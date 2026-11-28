@@ -1,0 +1,22 @@
+# Lightweight
+
+> Lightweight (store name "Lightweight Baby: Gym Log", subtitle "Sets & Reps Workout Tracker"; Russian store name "Lightweight: журнал тренировок") is a free gym log and workout tracker for iPhone (iOS 17+) and Android (8.0+). It has no ads, no account or login, no subscription and no server: all data stays on the phone and the app works offline. Not released yet: coming soon to the App Store and Google Play.
+
+Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Jetpack Compose on Android.
+
+## What it does
+- Programs and routines built from a library of 331 exercises with English and Russian names, plus custom exercises.
+- Active workout with a duration timer, a set table showing last time's numbers, sets with or without weight (bodyweight, added, assisted).
+- Rest timer between sets with plus/minus 15 seconds, skip, and a notification when rest ends.
+- Supersets and dropsets, warm-up and failure sets.
+- Progress: per-exercise charts (volume, heaviest weight, estimated 1RM, reps), records, weekly volume by muscle group, workout history, body weight and other measurements.
+- Kilograms and pounds; English and Russian; light, dark and system theme.
+- Data belongs to the user: backup file that restores across iPhone and Android, CSV export with Hevy-compatible columns, an in-app guide for moving to a new phone.
+- Import of workout history from Hevy, Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta and Setgraph, with a preview before saving; re-importing the same file skips workouts already imported.
+- Not included: ads, accounts, subscriptions, social feed, analytics, exercise videos, watch apps, AI workout plans, web version.
+
+## Pages
+- [Lightweight, English](https://lightweight.h0b0.dev/): what the app does, FAQ
+- [Lightweight, Russian](https://lightweight.h0b0.dev/ru/)
+- [How to move from Hevy to Lightweight](https://lightweight.h0b0.dev/move-from-hevy/): export from Hevy, import steps, what carries over
+- [Как переехать с Hevy на Lightweight](https://lightweight.h0b0.dev/ru/move-from-hevy/)

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как переехать с Hevy на Lightweight: перенос истории тренировок</title>
+<meta name="description" content="По шагам: выгрузи тренировки из Hevy в CSV-файл и перенеси всю историю в Lightweight, бесплатный журнал тренировок для iPhone и Android, который работает без интернета.">
+<link rel="canonical" href="https://lightweight.h0b0.dev/ru/move-from-hevy/">
+<link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/move-from-hevy/">
+<link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/move-from-hevy/">
+<link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/move-from-hevy/">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020e44" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lightweight">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Как переехать с Hevy на Lightweight">
+<meta property="og:description" content="Выгрузи тренировки из Hevy в CSV-файл и перенеси всю историю в Lightweight, бесплатный журнал тренировок.">
+<meta property="og:url" content="https://lightweight.h0b0.dev/ru/move-from-hevy/">
+<meta property="og:image" content="https://lightweight.h0b0.dev/og-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Иконка Lightweight и надпись: бесплатный журнал тренировок">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Как переехать с Hevy на Lightweight">
+<meta name="twitter:description" content="Выгрузи тренировки из Hevy в CSV-файл и перенеси всю историю в Lightweight.">
+<meta name="twitter:image" content="https://lightweight.h0b0.dev/og-ru.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Как переехать с Hevy на Lightweight","inLanguage":"ru","url":"https://lightweight.h0b0.dev/ru/move-from-hevy/","image":"https://lightweight.h0b0.dev/og-ru.png","author":{"@id":"https://lightweight.h0b0.dev/#yan"},"about":{"@id":"https://lightweight.h0b0.dev/#app"}},
+{"@type":"MobileApplication","@id":"https://lightweight.h0b0.dev/#app","name":"Lightweight: журнал тренировок","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","url":"https://lightweight.h0b0.dev/ru/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://lightweight.h0b0.dev/#yan"}},
+{"@type":"Person","@id":"https://lightweight.h0b0.dev/#yan","name":"Yan Igonin","url":"https://github.com/yanislav-igonin"}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/ru/"><img src="/img/icon-96.png" width="36" height="36" alt="">Lightweight</a>
+  <nav aria-label="Сайт"><a href="/ru/">Главная</a><a href="/move-from-hevy/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Как переехать с Hevy на Lightweight</h1>
+    <p class="lead">Здесь по шагам о том, как перенести всю историю тренировок из Hevy в Lightweight, бесплатный журнал тренировок для iPhone и Android без рекламы, без аккаунта и без интернета. Hevy умеет выгружать тренировки в CSV-файл, а Lightweight читает этот файл напрямую, так что все записанные подходы переезжают с тобой.</p>
+    <p class="muted">Lightweight еще нет в сторах, скоро он появится в App Store и Google Play. Шаги ниже описывают приложение в его текущем виде, и если до релиза что-то поменяется, я обновлю эту страницу.</p>
+  </div>
+  <figure class="shot">
+    <img src="/img/hevy-preview-ru.webp" width="540" height="1174" fetchpriority="high" alt="Превью импорта из Hevy: 23 тренировки, 450 подходов, диапазон дат и каждое упражнение из Hevy с упражнением Lightweight, в которое оно перейдет">
+    <figcaption>Превью импорта настоящего экспорта из Hevy.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <h2>Импорт из Hevy по шагам</h2>
+  <ol class="steps">
+    <li>
+      <h3>Выгрузи тренировки из Hevy</h3>
+      <p>В Hevy открой <span class="path">Профиль → Настройки → Export &amp; Import Data → Export Workouts</span>. Hevy соберет один CSV-файл со всеми тренировками. Сохрани его туда, где найдешь на телефоне с Lightweight, например в «Файлы» на iPhone или в «Загрузки» на Android. Если выгружал на другом устройстве, просто отправь файл себе.</p>
+      <p>Выгрузка только делает копию, из Hevy ничего не удаляется.</p>
+    </li>
+    <li>
+      <h3>Открой импорт в Lightweight</h3>
+      <p>Нажми шестеренку вверху вкладки «Тренировка», чтобы открыть настройки, долистай до раздела «Данные» и нажми <span class="path">Импорт из другого приложения</span>, а там выбери Hevy, он первый в списке. На iPhone в том же разделе есть еще отдельная строка <span class="path">Импорт из Hevy</span>. Дальше выбери CSV-файл.</p>
+      <figure class="shot">
+        <img src="/img/app-picker-ru.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Список приложений на экране импорта: первым Hevy, дальше Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook и Lyfta, у каждого подсказка, где лежит экспорт">
+        <figcaption>Список приложений для импорта, под каждым подсказка, где у него экспорт.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3>Проверь превью</h3>
+      <p>На этом шаге еще ничего не сохранено. Lightweight показывает, сколько в файле тренировок и подходов и за какие даты, а ниже каждое упражнение из Hevy и упражнение Lightweight, в которое оно перейдет. Нажми на любую строку, чтобы выбрать другое упражнение или создать его как свое. Упражнения, для которых пары не нашлось, станут твоими собственными, так что ничего не потеряется.</p>
+    </li>
+    <li>
+      <h3>Нажми «Импортировать»</h3>
+      <p>Импорт сохраняется целиком за один раз. В конце приложение напишет, сколько тренировок загружено и сколько пропущено, потому что они уже были. История, графики и рекорды сразу обновятся.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="cols">
+  <div>
+    <h2>Что переносится из Hevy</h2>
+    <ul>
+      <li>Каждая тренировка с названием, датой, временем начала и конца и заметками.</li>
+      <li>Упражнения в каждой тренировке, по порядку, с их заметками.</li>
+      <li>Каждый подход с весом и повторами или со временем для упражнений на время.</li>
+      <li>Разминочные подходы, подходы до отказа, дропсеты и суперсеты.</li>
+      <li>RPE, если ты его записывал.</li>
+      <li>Килограммы или фунты, в зависимости от экспорта. Единицы в Lightweight потом можно переключить в любой момент.</li>
+    </ul>
+    <p>Hevy пишет даты на языке телефона, с которого сделан экспорт, а Lightweight понимает и русские, и английские даты и названия упражнений.</p>
+  </div>
+  <div>
+    <h2>Что не переносится</h2>
+    <p>Импорт переносит историю тренировок. Программы один раз собираешь заново во вкладке «Программы», а замеры тела в импорт из Hevy не входят. Дистанция в кардио тоже не переносится.</p>
+    <h2>Повторный импорт безопасен</h2>
+    <p>Если какое-то время еще пишешь тренировки в Hevy, можно выгрузить файл заново и загрузить его еще раз. Тренировки, которые уже есть в Lightweight, с тем же временем начала и названием, пропускаются, так что дублей не будет.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Переезд со Strong, FitNotes и других приложений</h2>
+  <p>Тот же экран импорта читает экспорт еще из девяти приложений. Вот где у каждого лежит выгрузка:</p>
+  <ul>
+    <li>Strong: Настройки → Export Data.</li>
+    <li>FitNotes: Настройки → Spreadsheet Export → Workout (и Body Tracker для замеров).</li>
+    <li>JEFIT: на jefit.com, My Jefit → Settings → Data Controls → Export Data.</li>
+    <li>Fitbod (iPhone): Log → шестеренка → Export Workout Data.</li>
+    <li>StrongLifts 5x5: Настройки → Export Data.</li>
+    <li>Alpha Progression: Настройки → Export data (CSV).</li>
+    <li>GymBook: Настройки → Экспорт → Журнал (CSV). Замеры отдельным файлом.</li>
+    <li>Lyfta: Профиль → Настройки → Export Data.</li>
+    <li>Setgraph: Настройки → Account → Export Set Data.</li>
+  </ul>
+  <p>Если в файле не указано, в килограммах веса или в фунтах, превью спросит об этом перед импортом.</p>
+</section>
+
+<section>
+  <h2>А если когда-нибудь захочешь уйти с Lightweight</h2>
+  <p>Настройки → Данные → Выгрузить CSV сохраняет всю историю с теми же колонками, что и у экспорта Hevy, по строке на подход. Твои данные - это файл у тебя на телефоне, а не аккаунт на чужом сервере, так что забрать их можно всегда.</p>
+  <p class="soon">Скоро в App Store и Google Play</p>
+  <p><a href="/ru/">Что еще умеет Lightweight</a></p>
+</section>
+</main>
+<footer>
+  <p>Lightweight делает <a href="https://github.com/yanislav-igonin">Ян Игонин</a>, разработчик-одиночка, который сам ходит в зал. <a href="/move-from-hevy/" hreflang="en" lang="en">This guide in English</a>.</p>
+</footer>
+</div>
+</body>
+</html>

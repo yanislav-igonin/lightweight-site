@@ -20,3 +20,7 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 - [Lightweight, Russian](https://lightweight.h0b0.dev/ru/)
 - [How to move from Hevy to Lightweight](https://lightweight.h0b0.dev/move-from-hevy/): export from Hevy, import steps, what carries over
 - [Как переехать с Hevy на Lightweight](https://lightweight.h0b0.dev/ru/move-from-hevy/)
+- [Support](https://lightweight.h0b0.dev/support/): contact (lightweight@h0b0.dev), what to include, FAQ on moving to a new phone, imports, rest timer sound and notifications
+- [Поддержка](https://lightweight.h0b0.dev/ru/support/)
+- [Privacy policy](https://lightweight.h0b0.dev/privacy/): no data collected, everything stays on the phone
+- [Политика конфиденциальности](https://lightweight.h0b0.dev/ru/privacy/)

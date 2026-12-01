@@ -51,9 +51,14 @@ dl.faq dt{font-weight:750;font-size:19px;margin-top:22px}
 dl.faq dd{margin:6px 0 0;max-width:36em}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:15px;color:var(--muted)}
 footer a{color:var(--ink)}
+footer p{margin:0 0 8px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+footer nav a{padding:10px 0}
+.intro{padding:24px 0 40px}
 @media (min-width:820px){
   .hero{grid-template-columns:1fr 300px;align-items:center;padding-top:40px}
   .hero .shot img{width:300px}
   .feat{grid-template-columns:1fr auto}
   .cols{grid-template-columns:1fr 1fr}
+  .intro{padding-top:40px}
 }

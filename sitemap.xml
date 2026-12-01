@@ -28,4 +28,32 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/move-from-hevy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/move-from-hevy/"/>
   </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/support/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/ru/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/support/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/ru/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/privacy/"/>
+  </url>
 </urlset>

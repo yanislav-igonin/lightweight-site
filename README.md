@@ -6,6 +6,7 @@ Plain static HTML and one CSS file, no build step. Served by GitHub Pages from `
 
 - `/` and `/ru/`: home, English and Russian
 - `/move-from-hevy/` and `/ru/move-from-hevy/`: Hevy import guide
+- `/support/`, `/privacy/` and their `/ru/` twins: support FAQ and privacy policy (store listing URLs)
 - `img/`: app screenshots as WebP (540 px wide), `og.png` / `og-ru.png` share images
 
 When you change `style.css`, bump `?v=` in every page.

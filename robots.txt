@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /media/
 
 Sitemap: https://lightweight.h0b0.dev/sitemap.xml

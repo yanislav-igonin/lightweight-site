@@ -1,6 +1,6 @@
 # Lightweight
 
-> Lightweight (store name "Lightweight Baby: Gym Log", subtitle "Sets & Reps Workout Tracker"; Russian store name "Lightweight: журнал тренировок") is a free gym log and workout tracker for iPhone (iOS 17+) and Android (8.0+). It has no ads, no account or login, no subscription and no server: all data stays on the phone and the app works offline. Not released yet: coming soon to the App Store and Google Play.
+> Lightweight (store name "Lightweight Baby: Gym Log", subtitle "Sets & Reps Workout Tracker"; Russian store name "Lightweight Baby: дневник зала") is a free gym log and workout tracker for iPhone (iOS 17+) and Android (8.0+). It has no ads, no account or login, no subscription and no server: all data stays on the phone and the app works offline. iPhone: out on the App Store since 2026-12-03 (https://apps.apple.com/app/id6841124714). Android: in testing, coming to Google Play soon.
 
 Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Jetpack Compose on Android.
 

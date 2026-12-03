@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как переехать со Strong на Lightweight: перенос истории тренировок</title>
+<meta name="description" content="По шагам: выгрузи тренировки из Strong в CSV-файл и перенеси всю историю в Lightweight, бесплатный журнал тренировок для iPhone и Android без рекламы и без аккаунта.">
+<link rel="canonical" href="https://lightweight.h0b0.dev/ru/move-from-strong/">
+<link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/move-from-strong/">
+<link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/move-from-strong/">
+<link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/move-from-strong/">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020e44" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lightweight">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Как переехать со Strong на Lightweight">
+<meta property="og:description" content="Выгрузи тренировки из Strong в CSV-файл и перенеси всю историю в Lightweight, бесплатный журнал тренировок без интернета.">
+<meta property="og:url" content="https://lightweight.h0b0.dev/ru/move-from-strong/">
+<meta property="og:image" content="https://lightweight.h0b0.dev/og-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Как переехать со Strong на Lightweight">
+<meta name="twitter:description" content="Выгрузи тренировки из Strong в CSV-файл и перенеси всю историю в Lightweight, бесплатный журнал тренировок без интернета.">
+<meta name="twitter:image" content="https://lightweight.h0b0.dev/og-ru.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=3">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Как переехать со Strong на Lightweight","inLanguage":"ru","url":"https://lightweight.h0b0.dev/ru/move-from-strong/","image":"https://lightweight.h0b0.dev/og-ru.png","author":{"@id":"https://lightweight.h0b0.dev/#yan"},"about":{"@id":"https://lightweight.h0b0.dev/#app"}},
+{"@type":"MobileApplication","@id":"https://lightweight.h0b0.dev/#app","name":"Lightweight Baby: Gym Log","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","url":"https://lightweight.h0b0.dev/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://lightweight.h0b0.dev/#yan"}},
+{"@type":"Person","@id":"https://lightweight.h0b0.dev/#yan","name":"Yan Igonin","url":"https://github.com/yanislav-igonin"}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/ru/"><img src="/img/icon-96.png" width="36" height="36" alt="">Lightweight</a>
+  <nav aria-label="Сайт"><a href="/ru/">Главная</a><a href="/move-from-strong/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Как переехать со Strong на Lightweight</h1>
+    <p class="lead">Здесь по шагам о том, как перенести историю тренировок из Strong в Lightweight, бесплатный журнал тренировок для iPhone и Android без рекламы, без аккаунта, без подписки и без интернета. Strong умеет выгружать все тренировки в один CSV-файл, а Lightweight читает этот файл напрямую, так что записанные подходы переезжают с тобой.</p>
+    <p class="muted">Lightweight уже есть в App Store для iPhone, версия для Android на тестировании и скоро появится в Google Play. Шаги одинаковые на обеих платформах, и если что-то поменяется, я обновлю эту страницу.</p>
+  </div>
+  <figure class="shot">
+    <img src="/img/app-picker-ru.webp" width="540" height="1174" fetchpriority="high" alt="Список приложений на экране импорта: первым Hevy, дальше Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook и Lyfta, у каждого подсказка, где лежит экспорт">
+    <figcaption>Экран импорта, Strong второй в списке.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <h2>Импорт из Strong по шагам</h2>
+  <ol class="steps">
+    <li>
+      <h3>Выгрузи тренировки из Strong</h3>
+      <p>В Strong открой настройки (на iPhone это шестеренка на вкладке профиля) и нажми <span class="path">Export Data</span>, в некоторых версиях пункт называется <span class="path">Export Strong Data</span>. Strong сделает один CSV-файл со всей историей и откроет меню «Поделиться». Сохрани файл в «Файлы» на iPhone или в «Загрузки» на Android, а если выгружал на другом устройстве, просто отправь его себе.</p>
+      <p>Выгрузка только делает копию, из Strong ничего не удаляется.</p>
+    </li>
+    <li>
+      <h3>Открой импорт в Lightweight</h3>
+      <p>Нажми шестеренку вверху вкладки «Тренировка», чтобы открыть настройки, долистай до раздела «Данные», нажми <span class="path">Импорт из другого приложения</span> и выбери Strong. Потом выбери CSV-файл.</p>
+    </li>
+    <li>
+      <h3>Проверь превью</h3>
+      <p>На этом шаге еще ничего не сохранено. Lightweight показывает, сколько в файле тренировок и подходов и за какие даты, а потом каждое упражнение из Strong, например Bench Press (Barbell), рядом с упражнением Lightweight, в которое оно перейдет. Нажми на любую строку, чтобы выбрать другое упражнение или создать свое. Упражнения, которые ни с чем не совпали, станут твоими собственными, так что ничего не потеряется.</p>
+      <p>В обычной выгрузке из Strong на iPhone не написано, в килограммах веса или в фунтах. Тогда превью спросит, и надо выбрать ту единицу, в которой ты записывал в Strong.</p>
+    </li>
+    <li>
+      <h3>Нажми «Импорт»</h3>
+      <p>Импорт сохраняется за один раз. В конце видно, сколько тренировок перенесено и сколько пропущено, потому что они уже были. История, графики и рекорды обновляются сразу.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="cols">
+  <div>
+    <h2>Что переносится из Strong</h2>
+    <ul>
+      <li>Каждая тренировка с названием, датой, временем начала, длительностью и заметками.</li>
+      <li>Упражнения в каждой тренировке по порядку, с заметками.</li>
+      <li>Каждый подход с весом и повторениями или с секундами для упражнений на время, вроде планки.</li>
+      <li>Разминочные подходы, они так и помечаются.</li>
+      <li>RPE, если ты его записывал.</li>
+      <li>Килограммы или фунты. В некоторых вариантах выгрузки единица написана в файле, в обычной выгрузке с iPhone ее нет, и тогда ты выбираешь ее в превью.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Что не переносится</h2>
+    <p>В выгрузке Strong суперсеты никак не отмечены, поэтому такие тренировки переедут просто как упражнения по порядку. Записи таймера отдыха пропускаются, дистанция для кардио не переносится. Замеры тела в Strong выгружаются отдельно и в этот импорт не входят. Программы один раз собираешь заново на вкладке «Программы» в Lightweight.</p>
+    <h2>Повторный импорт безопасен</h2>
+    <p>Если ты еще какое-то время пользуешься Strong, выгрузи файл снова и загрузи новый. Тренировки, которые уже есть в Lightweight, с тем же временем начала и названием, пропускаются, так что ничего не задвоится.</p>
+    <h2>Если файл не открывается</h2>
+    <p>Strong несколько раз менял формат выгрузки, и Lightweight читает три известных мне варианта. Если твой файл все равно не читается, приложение покажет строку, на которой споткнулось, а не выкинет данные молча. Пришли мне эту строку на <a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a>, и я починю импорт.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Что ты получаешь в Lightweight</h2>
+  <p>Это журнал тренировок только с самым нужным: программы, подходы и повторения с прошлыми цифрами рядом, таймер отдыха, суперсеты и дропсеты, графики прогресса. Он бесплатный, без рекламы, без аккаунта и без подписки, и все хранится у тебя на телефоне. <a href="/ru/">Подробнее о приложении</a>.</p>
+  <p>Переезжаешь с Hevy? <a href="/ru/move-from-hevy/">Вот инструкция для Hevy</a>, там же написано, где лежит экспорт в FitNotes, JEFIT и других приложениях, которые поддерживаются.</p>
+  <h2>А если когда-нибудь захочешь уйти с Lightweight</h2>
+  <p>Настройки → Данные → Выгрузить CSV сохраняет всю историю, по строке на подход, с теми же колонками, что у экспорта из Hevy. Твои данные лежат файлом на телефоне, так что их всегда можно забрать.</p>
+  <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Скачать в App Store</a> <span class="soon">Google Play: скоро</span></p>
+</section>
+</main>
+<footer>
+  <p>Lightweight делает <a href="https://github.com/yanislav-igonin">Ян Игонин</a>, разработчик-одиночка, который сам ходит в зал. <a href="/move-from-strong/" hreflang="en" lang="en">This guide in English</a>.</p>
+  <nav aria-label="Помощь"><a href="/ru/support/">Поддержка</a><a href="/ru/privacy/">Политика конфиденциальности</a><a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a></nav>
+</footer>
+</div>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1826fb9b387e4b25a93e8b4f9c3fdf18"}'></script>
+</body>
+</html>

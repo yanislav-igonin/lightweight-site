@@ -64,3 +64,8 @@ footer nav a{padding:10px 0}
   .cols{grid-template-columns:1fr 1fr}
   .intro{padding-top:40px}
 }
+.cmp-wrap{overflow-x:auto}
+.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+.cmp thead th{font-size:15px;color:var(--muted);font-weight:600}
+.cmp tbody th{font-weight:650;width:24%}

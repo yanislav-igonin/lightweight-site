@@ -22,6 +22,12 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 - [Как переехать с Hevy на Lightweight](https://lightweight.h0b0.dev/ru/move-from-hevy/)
 - [How to move from Strong to Lightweight](https://lightweight.h0b0.dev/move-from-strong/): export from Strong, kg or lb question, what carries over (no supersets in Strong exports)
 - [Как переехать со Strong на Lightweight](https://lightweight.h0b0.dev/ru/move-from-strong/)
+- [Lightweight vs Hevy](https://lightweight.h0b0.dev/vs/hevy/): fair comparison checked 2026-12-04 (price, free tier limits, size, privacy label, permissions, what Hevy has that Lightweight doesn't), every fact sourced
+- [Lightweight или Hevy](https://lightweight.h0b0.dev/ru/vs/hevy/)
+- [Lightweight vs Strong](https://lightweight.h0b0.dev/vs/strong/): fair comparison checked 2026-12-04 (3 routine free limit, PRO price, size, Apple Watch)
+- [Lightweight или Strong](https://lightweight.h0b0.dev/ru/vs/strong/)
+- [Lightweight vs openGym](https://lightweight.h0b0.dev/vs/opengym/): fair comparison checked 2026-12-04 (both free and Data Not Collected; openGym is AGPL open source with 5,632 animated exercises, AI coach and Apple Watch; size)
+- [Lightweight или openGym](https://lightweight.h0b0.dev/ru/vs/opengym/)
 - [Support](https://lightweight.h0b0.dev/support/): contact (lightweight@h0b0.dev), what to include, FAQ on moving to a new phone, imports, rest timer sound and notifications
 - [Поддержка](https://lightweight.h0b0.dev/ru/support/)
 - [Privacy policy](https://lightweight.h0b0.dev/privacy/): no data collected, everything stays on the phone

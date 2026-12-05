@@ -70,4 +70,46 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/privacy/"/>
   </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/vs/hevy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/hevy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/hevy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/hevy/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/ru/vs/hevy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/hevy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/hevy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/hevy/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/vs/strong/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/strong/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/strong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/strong/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/ru/vs/strong/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/strong/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/strong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/strong/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/vs/opengym/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/opengym/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/opengym/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/opengym/"/>
+  </url>
+  <url>
+    <loc>https://lightweight.h0b0.dev/ru/vs/opengym/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/vs/opengym/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/vs/opengym/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/vs/opengym/"/>
+  </url>
 </urlset>

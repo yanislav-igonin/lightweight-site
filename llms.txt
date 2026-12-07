@@ -30,6 +30,14 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 - [Как переехать с Fitbod на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-fitbod/)
 - [How to move from StrongLifts 5x5 to Lightweight Baby](https://lightweight.h0b0.dev/move-from-stronglifts/): Settings > Export Data (or via Contact Support behind the paywall), work sets only
 - [Как переехать со StrongLifts 5x5 на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-stronglifts/)
+- [How to move from Alpha Progression to Lightweight Baby](https://lightweight.h0b0.dev/move-from-alpha-progression/): export from Alpha Progression, import steps, what carries over (workout history CSV, free in Alpha Progression; RIR stored as RPE, dropsets, no supersets in the export)
+- [Как переехать с Alpha Progression на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-alpha-progression/)
+- [How to move from GymBook to Lightweight Baby](https://lightweight.h0b0.dev/move-from-gymbook/): export from GymBook, import steps, what carries over (logs CSV plus the separate body measurements file, RPE read from notes)
+- [Как переехать с GymBook на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-gymbook/)
+- [How to move from Lyfta to Lightweight Baby](https://lightweight.h0b0.dev/move-from-lyfta/): export from Lyfta, import steps, what carries over (one CSV, supersets and set types, kg or lb question because the file has no unit)
+- [Как переехать с Lyfta на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-lyfta/)
+- [How to move from Setgraph to Lightweight Baby](https://lightweight.h0b0.dev/move-from-setgraph/): export from Setgraph, import steps, what carries over (set data CSV, sets grouped into workouts by time gaps over 3 hours)
+- [Как переехать с Setgraph на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-setgraph/)
 - [Lightweight Baby vs Hevy](https://lightweight.h0b0.dev/vs/hevy/): fair comparison checked 2026-12-04 (price, free tier limits, size, privacy label, permissions, what Hevy has that Lightweight Baby doesn't), every fact sourced
 - [Lightweight Baby или Hevy](https://lightweight.h0b0.dev/ru/vs/hevy/)
 - [Lightweight Baby vs Strong](https://lightweight.h0b0.dev/vs/strong/): fair comparison checked 2026-12-04 (3 routine free limit, PRO price, size, Apple Watch)

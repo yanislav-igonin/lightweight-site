@@ -22,6 +22,14 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 - [Как переехать с Hevy на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-hevy/)
 - [How to move from Strong to Lightweight Baby](https://lightweight.h0b0.dev/move-from-strong/): export from Strong, kg or lb question, what carries over (no supersets in Strong exports)
 - [Как переехать со Strong на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-strong/)
+- [How to move from FitNotes to Lightweight Baby](https://lightweight.h0b0.dev/move-from-fitnotes/): Spreadsheet Export (workouts + Body Tracker), one workout per day, no set types in the CSV
+- [Как переехать с FitNotes на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-fitnotes/)
+- [How to move from JEFIT to Lightweight Baby](https://lightweight.h0b0.dev/move-from-jefit/): web export from jefit.com, session times, cardio skipped, no set types in the export
+- [Как переехать с JEFIT на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-jefit/)
+- [How to move from Fitbod to Lightweight Baby](https://lightweight.h0b0.dev/move-from-fitbod/): iPhone export from the Log tab, warm-ups kept, no workout names or durations
+- [Как переехать с Fitbod на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-fitbod/)
+- [How to move from StrongLifts 5x5 to Lightweight Baby](https://lightweight.h0b0.dev/move-from-stronglifts/): Settings > Export Data (or via Contact Support behind the paywall), work sets only
+- [Как переехать со StrongLifts 5x5 на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-stronglifts/)
 - [Lightweight Baby vs Hevy](https://lightweight.h0b0.dev/vs/hevy/): fair comparison checked 2026-12-04 (price, free tier limits, size, privacy label, permissions, what Hevy has that Lightweight Baby doesn't), every fact sourced
 - [Lightweight Baby или Hevy](https://lightweight.h0b0.dev/ru/vs/hevy/)
 - [Lightweight Baby vs Strong](https://lightweight.h0b0.dev/vs/strong/): fair comparison checked 2026-12-04 (3 routine free limit, PRO price, size, Apple Watch)

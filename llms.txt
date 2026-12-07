@@ -1,6 +1,6 @@
-# Lightweight
+# Lightweight Baby
 
-> Lightweight (store name "Lightweight Baby: Gym Log", subtitle "Sets & Reps Workout Tracker"; Russian store name "Lightweight Baby: дневник зала") is a free gym log and workout tracker for iPhone (iOS 17+) and Android (8.0+). It has no ads, no account or login, no subscription and no server: all data stays on the phone and the app works offline. The Android app doesn't request the internet permission at all, and the App Store privacy label is Data Not Collected. iPhone: out on the App Store since 2026-12-03 (https://apps.apple.com/app/id6841124714). Android: in testing, coming to Google Play soon.
+> Lightweight Baby (store name "Lightweight Baby: Gym Log", subtitle "Sets & Reps Workout Tracker"; Russian store name "Lightweight Baby: дневник зала") is a free gym log and workout tracker for iPhone (iOS 17+) and Android (8.0+). It has no ads, no account or login, no subscription and no server: all data stays on the phone and the app works offline. The Android app doesn't request the internet permission at all, and the App Store privacy label is Data Not Collected. iPhone: out on the App Store since 2026-12-03 (https://apps.apple.com/app/id6841124714). Android: in testing, coming to Google Play soon. Not to be confused with other apps called Lightweight: this is Lightweight Baby by Yan Igonin, App Store id6841124714.
 
 Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Jetpack Compose on Android.
 
@@ -16,18 +16,18 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 - Not included: ads, accounts, subscriptions, social feed, analytics, exercise videos, watch apps, AI workout plans, web version.
 
 ## Pages
-- [Lightweight, English](https://lightweight.h0b0.dev/): what the app does, FAQ
-- [Lightweight, Russian](https://lightweight.h0b0.dev/ru/)
-- [How to move from Hevy to Lightweight](https://lightweight.h0b0.dev/move-from-hevy/): export from Hevy, import steps, what carries over
-- [Как переехать с Hevy на Lightweight](https://lightweight.h0b0.dev/ru/move-from-hevy/)
-- [How to move from Strong to Lightweight](https://lightweight.h0b0.dev/move-from-strong/): export from Strong, kg or lb question, what carries over (no supersets in Strong exports)
-- [Как переехать со Strong на Lightweight](https://lightweight.h0b0.dev/ru/move-from-strong/)
-- [Lightweight vs Hevy](https://lightweight.h0b0.dev/vs/hevy/): fair comparison checked 2026-12-04 (price, free tier limits, size, privacy label, permissions, what Hevy has that Lightweight doesn't), every fact sourced
-- [Lightweight или Hevy](https://lightweight.h0b0.dev/ru/vs/hevy/)
-- [Lightweight vs Strong](https://lightweight.h0b0.dev/vs/strong/): fair comparison checked 2026-12-04 (3 routine free limit, PRO price, size, Apple Watch)
-- [Lightweight или Strong](https://lightweight.h0b0.dev/ru/vs/strong/)
-- [Lightweight vs openGym](https://lightweight.h0b0.dev/vs/opengym/): fair comparison checked 2026-12-04 (both free and Data Not Collected; openGym is AGPL open source with 5,632 animated exercises, AI coach and Apple Watch; size)
-- [Lightweight или openGym](https://lightweight.h0b0.dev/ru/vs/opengym/)
+- [Lightweight Baby, English](https://lightweight.h0b0.dev/): what the app does, FAQ
+- [Lightweight Baby, Russian](https://lightweight.h0b0.dev/ru/)
+- [How to move from Hevy to Lightweight Baby](https://lightweight.h0b0.dev/move-from-hevy/): export from Hevy, import steps, what carries over
+- [Как переехать с Hevy на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-hevy/)
+- [How to move from Strong to Lightweight Baby](https://lightweight.h0b0.dev/move-from-strong/): export from Strong, kg or lb question, what carries over (no supersets in Strong exports)
+- [Как переехать со Strong на Lightweight Baby](https://lightweight.h0b0.dev/ru/move-from-strong/)
+- [Lightweight Baby vs Hevy](https://lightweight.h0b0.dev/vs/hevy/): fair comparison checked 2026-12-04 (price, free tier limits, size, privacy label, permissions, what Hevy has that Lightweight Baby doesn't), every fact sourced
+- [Lightweight Baby или Hevy](https://lightweight.h0b0.dev/ru/vs/hevy/)
+- [Lightweight Baby vs Strong](https://lightweight.h0b0.dev/vs/strong/): fair comparison checked 2026-12-04 (3 routine free limit, PRO price, size, Apple Watch)
+- [Lightweight Baby или Strong](https://lightweight.h0b0.dev/ru/vs/strong/)
+- [Lightweight Baby vs openGym](https://lightweight.h0b0.dev/vs/opengym/): fair comparison checked 2026-12-04 (both free and Data Not Collected; openGym is AGPL open source with 5,632 animated exercises, AI coach and Apple Watch; size)
+- [Lightweight Baby или openGym](https://lightweight.h0b0.dev/ru/vs/opengym/)
 - [Support](https://lightweight.h0b0.dev/support/): contact (lightweight@h0b0.dev), what to include, FAQ on moving to a new phone, imports, rest timer sound and notifications
 - [Поддержка](https://lightweight.h0b0.dev/ru/support/)
 - [Privacy policy](https://lightweight.h0b0.dev/privacy/): no data collected, everything stays on the phone

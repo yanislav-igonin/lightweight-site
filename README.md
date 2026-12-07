@@ -1,6 +1,6 @@
 # lightweight-site
 
-Landing page for Lightweight, a free offline gym log for iPhone and Android: https://lightweight.h0b0.dev
+Landing page for Lightweight Baby, a free offline gym log for iPhone and Android: https://lightweight.h0b0.dev
 
 Plain static HTML and one CSS file, no build step. Served by GitHub Pages from `main` with the custom domain in `CNAME` (DNS in Cloudflare, DNS only).
 

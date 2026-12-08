@@ -6,6 +6,7 @@ Made by Yan Igonin, a solo developer. Native apps: SwiftUI on iOS, Kotlin and Je
 
 ## What it does
 - Programs and routines built from a library of 331 exercises with English and Russian names, plus custom exercises.
+- Ready-made programs (since iOS 1.1.0, 2026-12-07): Full Body, Push / Pull / Legs, Upper / Lower, Barbell 5x5 for beginners, Legs & Glutes, Bars & Bodyweight. Adding one makes an editable copy. Workouts can also be started without a plan.
 - Active workout with a duration timer, a set table showing last time's numbers, sets with or without weight (bodyweight, added, assisted).
 - Rest timer between sets with plus/minus 15 seconds, skip, and a notification when rest ends.
 - Supersets and dropsets, warm-up and failure sets.

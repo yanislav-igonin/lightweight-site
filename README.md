@@ -8,6 +8,8 @@ Plain static HTML and one CSS file, no build step. Served by GitHub Pages from `
 - `/move-from-hevy/` and `/ru/move-from-hevy/`: Hevy import guide
 - `/move-from-strong/` and `/ru/move-from-strong/`: Strong import guide
 - `/support/`, `/privacy/` and their `/ru/` twins: support FAQ and privacy policy (store listing URLs)
+- `set.js`: the set row on the home pages, ticking a set starts the rest timer
+- `fonts/`: Fira Sans Condensed ExtraBold for headings, Latin and Cyrillic subsets (OFL)
 - `img/`: app screenshots as WebP (540 px wide), `og.png` / `og-ru.png` share images
 
 When you change `style.css`, bump `?v=` in every page.

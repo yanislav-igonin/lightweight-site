@@ -29,7 +29,8 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="preload" href="/fonts/fira-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"MobileApplication","@id":"https://lightweight.h0b0.dev/#app","name":"Lightweight Baby","alternateName":["Lightweight Baby: Gym Log","Lightweight Baby: дневник зала"],"sameAs":["https://apps.apple.com/app/id6841124714","https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"],"downloadUrl":["https://apps.apple.com/app/id6841124714","https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"],"description":"A free gym log and workout tracker for iPhone and Android. Programs, sets and reps, rest timer, supersets and dropsets, progress charts and body measurements. No ads, no account, no subscription, works offline. Imports workout history from Hevy, Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta and Setgraph.","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","inLanguage":["en","ru"],"url":"https://lightweight.h0b0.dev/","image":"https://lightweight.h0b0.dev/icon-192.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://lightweight.h0b0.dev/#yan"}},
@@ -49,37 +50,43 @@
 <body>
 <div class="wrap">
 <header class="top">
-  <a class="brand" href="/"><img src="/img/icon-96.png" width="36" height="36" alt="">Lightweight Baby</a>
+  <a class="brand" href="/"><img src="/img/icon-96.png" width="36" height="36" alt=""><span>Lightweight Baby</span></a>
   <nav aria-label="Site"><a href="/move-from-hevy/">Hevy import</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
 </header>
 <main>
-<div class="hero">
+<div class="hero home">
   <div>
     <figure class="set">
       <table>
         <thead><tr><th scope="col">set</th><th scope="col">kg</th><th scope="col">reps</th><th scope="col"><span class="muted">done</span></th></tr></thead>
-        <tbody><tr><td>1</td><td>80</td><td>8</td><td>✓</td></tr></tbody>
+        <tbody>
+          <tr><td>1</td><td>80</td><td>8</td><td><input type="checkbox" autocomplete="off" checked aria-label="Set 1 done"></td></tr>
+          <tr><td>2</td><td>80</td><td>8</td><td><input type="checkbox" autocomplete="off" aria-label="Set 2 done"></td></tr>
+        </tbody>
       </table>
+      <div class="rest" role="timer" aria-label="Rest timer"><span class="time">2:30</span><span class="bar"><i></i></span><button type="button" data-add="-15" aria-label="Take off 15 seconds">−15</button><button type="button" data-add="15" aria-label="Add 15 seconds">+15</button><button type="button">Skip</button></div>
       <figcaption>Write down the set, then go rest. That's what this app is for.</figcaption>
     </figure>
     <h1>Lightweight Baby: a free gym log for iPhone and Android</h1>
     <p class="lead">Lightweight Baby is a free gym log and workout tracker for iPhone and Android. It has no ads, no account and no subscription, and it works offline, because every workout is stored on your phone and nowhere else.</p>
-    <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Download on the App Store</a> <a class="store" href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Get it on Google Play</a></p>
-    <p class="muted">The iPhone app is free on the App Store. The Android app is free on <a href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Google Play</a>, and the same build is also available as an <a href="/android/">APK</a>. Not to be confused with other apps called Lightweight.</p>
+    <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Download on the <b>App Store</b></a> <a class="store" href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Get it on <b>Google Play</b></a></p>
   </div>
-  <figure class="shot">
+  <figure class="shot cut" style="--cut:0.7">
     <img src="/img/workout-en.webp" width="540" height="1174" fetchpriority="high" alt="Lightweight Baby workout screen: bench press sets with last time's numbers, finished sets ticked, the current set highlighted, and a superset of shoulder press and lateral raise below">
   </figure>
+  <p class="muted note">The iPhone app is free on the App Store. The Android app is free on <a href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Google Play</a>, and the same build is also available as an <a href="/android/">APK</a>. Not to be confused with other apps called Lightweight.</p>
 </div>
 
-<section>
+<section class="side">
   <h2>Why I built another gym tracker</h2>
+  <div>
   <p>I've been logging my workouts in Hevy for a long time, and honestly it mostly works for me. But every time I'm standing between sets with sweaty hands, waiting for the app to load, closing a popup about a premium plan and scrolling past a social feed I never asked for, I think the same thing: I just want to write down that I did 80 kg for 8 and go rest.</p>
   <p>So I built Lightweight Baby. It's a gym tracker that does the basics and nothing else. What's not there is the stuff that makes these apps slow. There's no account, no login and no server. Everything lives on your phone, so the app is built to open right away and work in a basement gym with zero signal. There are no ads and no subscription either, because there's nothing to sell you.</p>
   <p>It's a small app made by one developer who goes to the gym and got tired of waiting for his tracker. Light weight, baby.</p>
+  </div>
 </section>
 
-<section class="feat">
+<section class="feat stand">
   <div>
     <h2>A workout tracker for sets and reps</h2>
     <p>You build a program from the built-in library of 331 exercises, with names in English and Russian, or add your own exercises. Then you start a workout, and the duration timer runs at the top of the screen.</p>
@@ -87,41 +94,45 @@
     <h3>Rest timer between sets</h3>
     <p>Ticking a set starts the rest timer. You can add or take off 15 seconds or skip it, and if the phone is in your pocket, a notification tells you when rest is over.</p>
   </div>
-  <figure class="shot">
+  <figure class="shot cut" style="--cut:0.64">
     <img src="/img/rest-en.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Rest timer counting down 1:25 of 2:30, with minus 15 s, plus 15 s and Skip buttons and the next set below">
   </figure>
 </section>
 
-<section class="feat">
+<div class="pair">
+<section class="stand">
   <div>
     <h2>Ready-made programs</h2>
     <p>Don't want to build a program from scratch? The Programs tab has ready-made ones: Full Body, Push / Pull / Legs, Upper / Lower, Barbell 5x5 for beginners, Legs &amp; Glutes and Bars &amp; Bodyweight. Each one says how many workouts it has and how often to train. Pick one and it becomes your own folder of workouts, a copy you can change however you like.</p>
     <p>On first launch the app offers to create your first workout or pick a ready one. And if you just want to train, start a workout without a plan and add exercises as you go.</p>
   </div>
-  <figure class="shot">
+  <figure class="shot cut" style="--cut:0.8">
     <img src="/img/programs-en.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Programs tab: Workout without a plan, New workout and New folder buttons, and the active PPL folder with Push A, Pull A and Legs A, each with a Start routine button">
   </figure>
 </section>
 
-<section class="feat">
+<section class="stand">
   <div>
     <h2>Supersets and dropsets</h2>
     <p>In the routine editor you can group exercises into a superset. During the workout the app moves you to the next exercise after each set and starts the rest timer only after the whole round.</p>
     <p>A set can also be a dropset. When you tick it, the drop rows appear underneath with the weight already reduced by the percentage you picked, so you don't do math with a barbell in your hands. Warm-up and failure sets are marked too.</p>
   </div>
-  <figure class="shot">
+  <figure class="shot cut" style="--cut:0.895">
     <img src="/img/overview-en.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Push A routine overview: Start routine button, a volume chart of past workouts, planned bench press sets and the start of superset A">
   </figure>
 </section>
+</div>
 
-<section>
+<section class="feat stand">
+  <div>
   <h2>Progress charts for every exercise</h2>
   <p>Every exercise has its own chart of volume, heaviest weight, estimated one-rep max or reps, over one month, three months, a year or all time, plus your records. There's also a weekly volume chart with a breakdown by muscle group, the full workout history, and a body weight chart with other body measurements.</p>
+  </div>
   <div class="shots">
-    <figure class="shot">
+    <figure class="shot cut" style="--cut:0.835">
       <img src="/img/progress-en.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Bench press volume chart over three months, up 363 kg, with records: heaviest weight, best set, best session volume and best e1RM">
     </figure>
-    <figure class="shot">
+    <figure class="shot cut" style="--cut:0.72">
       <img src="/img/summary-en.webp" width="540" height="1174" loading="lazy" decoding="async" alt="Workout complete screen: 23 minutes, 4117 kg volume, 8 sets, and the new records set in this workout">
     </figure>
   </div>
@@ -137,17 +148,20 @@
     <h2>Import from Hevy and 9 other apps</h2>
     <p>If you're coming from Hevy, you can bring over your whole workout history from Hevy's CSV export. Lightweight Baby also imports exports from Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta and Setgraph.</p>
     <p>Before anything is saved you see a preview of what's in the file, and importing the same file twice doesn't create duplicates.</p>
-    <p><a href="/move-from-hevy/">Import your Hevy workouts into Lightweight Baby, step by step</a></p>
-    <p><a href="/move-from-strong/">How to move from Strong to Lightweight Baby, step by step</a></p>
-    <p><a href="/move-from-fitnotes/">How to move from FitNotes to Lightweight Baby, step by step</a></p>
-    <p><a href="/move-from-jefit/">How to move from JEFIT to Lightweight Baby, step by step</a></p>
-    <p><a href="/move-from-fitbod/">How to move from Fitbod to Lightweight Baby, step by step</a></p>
-    <p><a href="/move-from-stronglifts/">How to move from StrongLifts 5x5 to Lightweight Baby, step by step</a></p>
   </div>
+  <ul class="moves">
+    <li><a href="/move-from-hevy/">Import your Hevy workouts into Lightweight Baby, step by step</a></li>
+    <li><a href="/move-from-strong/">How to move from Strong to Lightweight Baby, step by step</a></li>
+    <li><a href="/move-from-fitnotes/">How to move from FitNotes to Lightweight Baby, step by step</a></li>
+    <li><a href="/move-from-jefit/">How to move from JEFIT to Lightweight Baby, step by step</a></li>
+    <li><a href="/move-from-fitbod/">How to move from Fitbod to Lightweight Baby, step by step</a></li>
+    <li><a href="/move-from-stronglifts/">How to move from StrongLifts 5x5 to Lightweight Baby, step by step</a></li>
+  </ul>
 </section>
 
-<section>
+<section class="side">
   <h2>What's in the app and what isn't</h2>
+  <div>
   <table class="log">
     <thead><tr><th scope="col">Feature</th><th scope="col"><span class="muted">in</span></th></tr></thead>
     <tbody>
@@ -166,10 +180,12 @@
       <tr><td>Exercise videos, watch app, AI workout plans</td><td>✕</td></tr>
     </tbody>
   </table>
+  </div>
 </section>
 
-<section>
+<section class="side">
   <h2>Questions</h2>
+  <div>
   <dl class="faq">
     <dt>Is Lightweight Baby free?</dt>
     <dd>Yes. There are no ads, no subscription and nothing to buy inside the app.</dd>
@@ -186,7 +202,13 @@
     <dt>Is there a web or watch version?</dt>
     <dd>No. Lightweight Baby is a phone app for iPhone and Android only.</dd>
   </dl>
+  </div>
 </section>
+
+<div class="last">
+  <p class="say">Write down the set,<br> then go rest.</p>
+  <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Download on the <b>App Store</b></a> <a class="store" href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Get it on <b>Google Play</b></a></p>
+</div>
 </main>
 <footer>
   <p>Move from: <a href="/move-from-hevy/">Hevy</a>, <a href="/move-from-strong/">Strong</a>, <a href="/move-from-alpha-progression/">Alpha Progression</a>, <a href="/move-from-fitbod/">Fitbod</a>, <a href="/move-from-fitnotes/">FitNotes</a>, <a href="/move-from-gymbook/">GymBook</a>, <a href="/move-from-jefit/">JEFIT</a>, <a href="/move-from-lyfta/">Lyfta</a>, <a href="/move-from-setgraph/">Setgraph</a>, <a href="/move-from-stronglifts/">StrongLifts 5x5</a>.</p>
@@ -195,6 +217,7 @@
   <nav aria-label="Help"><a href="/android/">Android APK</a><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a><a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a></nav>
 </footer>
 </div>
+<script defer src="/set.js?v=1"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1826fb9b387e4b25a93e8b4f9c3fdf18"}'></script>
 </body>
 </html>

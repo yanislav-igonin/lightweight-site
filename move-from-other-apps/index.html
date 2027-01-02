@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Import workouts from FitNotes, JEFIT, Fitbod, StrongLifts and 4 more apps</title>
+<meta name="description" content="Where FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta and Setgraph keep their CSV export, and what each file brings into Lightweight Baby, a free offline gym log.">
+<link rel="canonical" href="https://lightweight.h0b0.dev/move-from-other-apps/">
+<link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/move-from-other-apps/">
+<link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/move-from-other-apps/">
+<link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/move-from-other-apps/">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020e44" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lightweight Baby">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Move to Lightweight Baby from FitNotes, JEFIT, Fitbod and 5 more apps">
+<meta property="og:description" content="Where FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta and Setgraph keep their CSV export, and what each file brings into Lightweight Baby, a free offline gym log.">
+<meta property="og:url" content="https://lightweight.h0b0.dev/move-from-other-apps/">
+<meta property="og:image" content="https://lightweight.h0b0.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fira-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Move to Lightweight Baby from FitNotes, JEFIT, Fitbod and 5 more apps", "inLanguage": "en", "url": "https://lightweight.h0b0.dev/move-from-other-apps/", "image": "https://lightweight.h0b0.dev/og.png", "dateModified": "2027-01-02", "author": {"@id": "https://lightweight.h0b0.dev/#yan"}, "about": {"@id": "https://lightweight.h0b0.dev/#app"}}, {"@type": "MobileApplication", "@id": "https://lightweight.h0b0.dev/#app", "name": "Lightweight Baby", "alternateName": ["Lightweight Baby: Gym Log", "Lightweight Baby: дневник зала"], "sameAs": ["https://apps.apple.com/app/id6841124714", "https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"], "downloadUrl": ["https://apps.apple.com/app/id6841124714", "https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"], "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "url": "https://lightweight.h0b0.dev/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://lightweight.h0b0.dev/#yan"}}, {"@type": "Person", "@id": "https://lightweight.h0b0.dev/#yan", "name": "Yan Igonin", "url": "https://github.com/yanislav-igonin"}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/"><img src="/img/icon-96.png" width="36" height="36" alt=""><span>Lightweight Baby</span></a>
+  <nav aria-label="Site"><a href="/">Home</a><a href="/ru/move-from-other-apps/" hreflang="ru" lang="ru">Русский</a></nav>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Move to Lightweight Baby from FitNotes, JEFIT, Fitbod and 5 more apps</h1>
+    <p class="lead">Lightweight Baby is a free gym log for iPhone and Android with no ads, no account and no internet needed. It reads the CSV export of eight apps on this page, so the sets you've logged come with you. The import works the same for all of them. What differs is where each app hides its export and what it puts in the file.</p>
+    <p>Your app: <a href="#fitnotes">FitNotes</a>, <a href="#jefit">JEFIT</a>, <a href="#fitbod">Fitbod</a>, <a href="#stronglifts">StrongLifts 5x5</a>, <a href="#alpha-progression">Alpha Progression</a>, <a href="#gymbook">GymBook</a>, <a href="#lyfta">Lyfta</a>, <a href="#setgraph">Setgraph</a>.</p>
+    <p class="muted">Coming from Hevy or Strong? They have their own guides: <a href="/move-from-hevy/">Hevy</a>, <a href="/move-from-strong/">Strong</a>.</p>
+  </div>
+  <figure class="shot">
+    <img src="/img/app-picker-ru.webp" width="540" height="1174" fetchpriority="high" alt="List of apps on the import screen: Hevy first, then Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook and Lyfta, each with a note on where its export lives">
+    <figcaption>The import screen lists every supported app (Russian interface). Setgraph is the last one, below Lyfta.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <h2>The import, step by step</h2>
+  <ol class="steps">
+    <li>
+      <h3>Export a CSV file from your old app</h3>
+      <p>Find your app below for the exact menu path. Save the file to Files on iPhone or to Downloads on Android, or send it to yourself if Lightweight Baby is on another phone. Exporting only makes a copy, so nothing is deleted from the old app.</p>
+    </li>
+    <li>
+      <h3>Open the import screen</h3>
+      <p>In Lightweight Baby tap the gear at the top of the Workout tab to open Settings, scroll to Data, tap <span class="path">Import from another app</span>, pick your app and choose the file.</p>
+    </li>
+    <li>
+      <h3>Check the preview</h3>
+      <p>Nothing is saved yet at this point. You see how many workouts and sets are in the file, the date range, and every exercise name next to the Lightweight Baby exercise it maps to. Tap any row to pick a different exercise or to keep it as your own custom one. Exercises that don't match anything become custom exercises, so nothing gets lost.</p>
+    </li>
+    <li>
+      <h3>Tap Import</h3>
+      <p>The import is saved in one go. When it's done, you see how many workouts were imported and how many were skipped because they were already there. Your history, charts and records update right away.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>What each export has in it</h2>
+  <p>If something isn't in the file, no app can bring it over. All eight have dates, exercises, weight and reps.</p>
+  <table class="cmp five" role="table">
+    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">App</th><th scope="col" role="columnheader">Workout names</th><th scope="col" role="columnheader">Set types</th><th scope="col" role="columnheader">Supersets</th><th scope="col" role="columnheader">Body measurements</th></tr></thead>
+    <tbody role="rowgroup">
+    <tr role="row"><th scope="row" role="rowheader"><a href="#fitnotes">FitNotes</a></th><td data-h="Workout names" role="cell">No</td><td data-h="Set types" role="cell">No</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">Yes, second file</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#jefit">JEFIT</a></th><td data-h="Workout names" role="cell">No</td><td data-h="Set types" role="cell">No</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">Not imported</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#fitbod">Fitbod</a></th><td data-h="Workout names" role="cell">No</td><td data-h="Set types" role="cell">Warm-up</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">No</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#stronglifts">StrongLifts 5x5</a></th><td data-h="Workout names" role="cell">Yes</td><td data-h="Set types" role="cell">No, work sets only</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">Not imported</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#alpha-progression">Alpha Progression</a></th><td data-h="Workout names" role="cell">Yes</td><td data-h="Set types" role="cell">Warm-up, drop</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">Not imported</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#gymbook">GymBook</a></th><td data-h="Workout names" role="cell">Yes</td><td data-h="Set types" role="cell">Warm-up</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">Yes, second file</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#lyfta">Lyfta</a></th><td data-h="Workout names" role="cell">Yes</td><td data-h="Set types" role="cell">Warm-up, drop, failure</td><td data-h="Supersets" role="cell">Yes</td><td data-h="Body measurements" role="cell">No</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#setgraph">Setgraph</a></th><td data-h="Workout names" role="cell">No</td><td data-h="Set types" role="cell">Warm-up, drop, failure</td><td data-h="Supersets" role="cell">No</td><td data-h="Body measurements" role="cell">No</td></tr>
+    </tbody>
+  </table>
+  <p>Routines aren't imported from any of these apps: you set them up once in the Programs tab. Distance for cardio isn't imported either.</p>
+</section>
+
+<section id="fitnotes">
+  <h2>FitNotes</h2>
+  <h3>Export</h3>
+  <p>On Android, tap the <span class="path">⋮</span> menu on the FitNotes home screen, open <span class="path">Settings</span>, and under Data tap <span class="path">Spreadsheet Export</span>. Choose <span class="path">Workout</span>, then <span class="path">Save Export</span> to keep the CSV file on the phone or <span class="path">Share Export</span> to send it to yourself or to Google Drive. If you track body weight in FitNotes, do the same once more with <span class="path">Body Tracker</span>: that's a second CSV file.</p>
+  <p>FitNotes for iPhone is a separate app from another developer. There it's <span class="path">Settings → Backup &amp; Export → Export CSV</span>, for workout data or body tracker data, saved to iCloud Drive or sent by email. Lightweight Baby reads the CSV from both apps.</p>
+  <p>Use the CSV export, not Backup. The .fitnotes backup file is FitNotes' own database, and Lightweight Baby doesn't read it.</p>
+  <p>FitNotes writes kg or lbs on every row, so there's no unit question here, and a file with both units is fine.</p>
+  <p>If you exported the Body Tracker too, run the import once more with that file. Your measurements show up on the Progress tab.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every training day as one workout with its date. FitNotes doesn't save workout names or start times, so each day comes over named Workout plus the date, with no duration.</li>
+      <li>The exercises of each day in the order you logged them. Set comments are gathered into the exercise note.</li>
+      <li>Every set with weight and reps, or time for timed exercises like a plank.</li>
+      <li>Bodyweight sets, where FitNotes has no weight, come over as bodyweight.</li>
+      <li>Kilograms or pounds as written on each row, so exercise specific units work too.</li>
+      <li>From the Body Tracker file: body weight, body fat, waist, chest, arms and thighs, with date and time.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>FitNotes' CSV has no warm-up, drop or failure marks, no RPE and no supersets, so every set comes over as a normal working set. Distance for cardio isn't imported, the time is. Body Tracker entries other than the six above, like neck or height, are skipped, and lengths such as waist come over as the number in the file, with no inch to centimeter conversion.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="http://www.fitnotesapp.com/settings/">FitNotes for Android: Settings help</a>, <a href="https://www.getfitnotes.com/docs/backup-export.html">FitNotes for iPhone: Backup &amp; Export</a>.</p>
+</section>
+
+<section id="jefit">
+  <h2>JEFIT</h2>
+  <h3>Export</h3>
+  <p>JEFIT's export lives on the website, not in the app. Sign in at jefit.com in a browser, open <span class="path">Settings</span>, go to <span class="path">Data Controls</span> and choose <span class="path">Export Data</span>. You get one CSV file with your whole account history. If you downloaded it on a computer, send it to your phone, for example by email or cloud storage.</p>
+  <p>Don't open and re-save the file in Excel or Google Sheets first. It's split into sections, and a spreadsheet app tends to break that layout. Import the file exactly as you downloaded it.</p>
+  <p>The file says whether your JEFIT account uses kilograms or pounds, so there's no unit question here.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every workout session with its start and end time. JEFIT doesn't export workout names, so each one comes over named Workout plus the date.</li>
+      <li>The exercises of each session in the order you logged them, including your own custom exercises.</li>
+      <li>Every set with weight and reps, and timed holds like a plank or a wall sit as seconds.</li>
+      <li>Bodyweight sets, logged with no weight in JEFIT, as bodyweight.</li>
+      <li>Your exercise notes.</li>
+      <li>Kilograms or pounds, taken from your JEFIT account setting.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>JEFIT lets you mark warm-up, failure and drop sets and group supersets, but the workout logs in its export don't include them, so every set comes over as a normal working set. Cardio entries are skipped. Body stats from your JEFIT profile, your plans and routines, and rest times aren't imported. Exercises you opened in a workout but didn't log any sets for are skipped too.</p>
+    <p>JEFIT stores session times in UTC plus one time zone offset for your account. Lightweight Baby applies that offset to your whole history, so workouts you logged while traveling or on the other side of a daylight saving change can show up an hour off. The dates and sets are not affected.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://www.jefit.com/support/faq">JEFIT FAQ: Can I export my JEFIT data?</a>.</p>
+</section>
+
+<section id="fitbod">
+  <h2>Fitbod</h2>
+  <h3>Export</h3>
+  <p>In Fitbod on iPhone, open the <span class="path">Log</span> tab, tap the gear in the top right corner, scroll down and tap <span class="path">Export Workout Data</span>. Fitbod makes a CSV file, usually called WorkoutExport.csv, and opens the share sheet. Save it to Files, or send it to yourself if Lightweight Baby is on another phone.</p>
+  <p>Fitbod's own help center doesn't describe this export, so these steps come from other apps' import guides. If the menu looks different in your version, look for the export in the settings on the Log tab. On Android I couldn't find an export button in Fitbod. Fitbod support can send a data file, but its layout is different and Lightweight Baby can't read it yet.</p>
+  <p>The file's header says kilograms or pounds, so there's no unit question here.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every workout with its date and start time. Fitbod writes times in UTC, and Lightweight Baby shows them in your phone's time zone.</li>
+      <li>The exercises of each workout in order, with their notes.</li>
+      <li>Every set with weight and reps, or seconds for timed sets.</li>
+      <li>Warm-up sets, marked as warm-ups.</li>
+      <li>Dumbbell weights per dumbbell, exactly as you logged them. Fitbod's volume multiplier for pairs is ignored.</li>
+      <li>Kilograms or pounds, whichever your export uses.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>Fitbod's export has no workout names and no end time, so workouts come over named Workout plus the date, with no duration. It has no drop or failure sets, no RPE and no supersets, so those sets come over as normal working sets. Distance, incline and resistance for cardio aren't imported. Fitbod's saved workouts and generated plans aren't in the export. Body measurements aren't part of Fitbod's export either.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://griptapp.com/help/import-from-fitbod">Gript: How to import workouts from Fitbod (third party; Fitbod's help center doesn't document the export)</a>.</p>
+</section>
+
+<section id="stronglifts">
+  <h2>StrongLifts 5x5</h2>
+  <h3>Export</h3>
+  <p>Open StrongLifts and go to <span class="path">Settings → Export Data</span>. Your data shows up as a CSV document. Tap the share button to email yourself a copy, or save it to Files on iPhone or to Downloads on Android.</p>
+  <p>If you're stuck on the StrongLifts paywall, there's another way from StrongLifts' own help: tap the menu icon in the top right corner, tap <span class="path">Contact Support</span>, and send the pre-filled email to your own address. The CSV comes attached to that email.</p>
+  <p>The file's header says KG or LB, so there's no unit question here.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every workout with its name, like Workout A or Workout B, the date, and the start and end time.</li>
+      <li>The exercises in each workout, in order, with their notes.</li>
+      <li>Every work set with weight and reps, from the Set 1, Set 2 and further columns.</li>
+      <li>Bodyweight sets with no weight, and timed sets when the file has them.</li>
+      <li>Kilograms or pounds, whichever your export uses.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>A set you missed, saved with 0 reps, is left out. Warm-up sets aren't in the StrongLifts export, and it has no RPE, drop sets or supersets. The body weight column, the program name and the summary columns such as e1RM and volume aren't imported: Lightweight Baby works out its own records and volume from your sets. Your Workout A and Workout B you set up once in Lightweight Baby's Programs tab, and you can log body weight there on the Progress tab.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://support.stronglifts.com/article/131-export">StrongLifts help: How do I export my StrongLifts workouts?</a>.</p>
+</section>
+
+<section id="alpha-progression">
+  <h2>Alpha Progression</h2>
+  <h3>Export</h3>
+  <p>In Alpha Progression, open Settings and find the data export (other import guides call it <span class="path">Export training data</span>). Alpha Progression writes a separate CSV file for each kind of data: plans, workout history, custom exercises and body measurements. Lightweight Baby needs the <span class="path">workout history</span> file. Newer versions let you send it by email, download the .csv or copy it to the clipboard; pick email or download, because you need a file.</p>
+  <p>Alpha Progression's own guide confirms the CSV export but doesn't name the menu items, so the labels in your version may differ a little.</p>
+  <p>Alpha Progression names exercises together with the equipment, like Bench Press · Barbell, so that's what you'll see in the list. The file says for every exercise whether it's in kilograms or pounds, so there's no unit question here.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every logged workout with its name, date, start time and duration. The plan, day and week labels after the name are left out.</li>
+      <li>The exercises in each workout, in order, with their notes.</li>
+      <li>Every set with weight and reps, reps only for bodyweight exercises, or time for timed exercises like a plank. Bodyweight plus extra weight, like +10, comes over as added weight.</li>
+      <li>Warm-up sets, when Alpha Progression's warm-up calculator wrote them into the export.</li>
+      <li>Dropsets. The file only says how many dropsets an exercise had, so the last that many sets become drops of the set before them.</li>
+      <li>RIR, if you tracked it, stored as RPE: RIR 2 becomes RPE 8.</li>
+      <li>Kilograms and pounds, even mixed in one workout. Pounds are converted, and you can switch the unit in Lightweight Baby later.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>I haven't seen supersets marked in any Alpha Progression export, so superset workouts come over as plain exercises in order. Sets you planned but never logged are skipped. Cardio comes over as time only, without distance. Plans, custom exercise details and body measurements are separate files in Alpha Progression and aren't part of this import.</p>
+    <p>Alpha Progression has no Russian interface, and the import is built on real exports made with the English one. If your app runs in another language, like German, some labels in the file may be translated and the import can fail.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://alphaprogression.com/en/blog/alpha-progression-guide">Alpha Progression: The Complete Alpha Progression Guide, section Exporting your data (official)</a>, <a href="https://apps.apple.com/us/app/alpha-progression-gym-tracker/id1462277793">Alpha Progression on the App Store: description and release notes on export options (official)</a>, <a href="https://symmetricstrength.com/import">Symmetric Strength import guide, which names the menu item Export training data (third party)</a>.</p>
+</section>
+
+<section id="gymbook">
+  <h2>GymBook</h2>
+  <h3>Export</h3>
+  <p>In GymBook, open Settings, go to <span class="path">Export</span> (older versions call it <span class="path">Export via email</span>) and tap <span class="path">Logs</span>, the item that exports logs as CSV and XML files. GymBook makes both files; Lightweight Baby needs the CSV, named like GymBook-Logs-2026-12-07.csv. Body measurements are a separate export, and you can import that file too. Save the files to Files, or mail them to yourself if you want them on another phone.</p>
+  <p>In GymBook's own app text, export is listed as a GymBook Pro feature, so it may be locked in the free version.</p>
+  <p>GymBook writes the unit into every weight, like 60 kg or 135 lb, so there's no unit question, and pounds are converted.</p>
+  <p>For body measurements, run the import once more, pick GymBook again and choose the measurements file.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every workout, by date and workout name. It runs from the first to the last logged set.</li>
+      <li>The exercises in each workout, in order. Notes on sets are collected into the exercise note.</li>
+      <li>Every set with weight and reps, or time for timed exercises like a plank. Kilograms and pounds, even mixed.</li>
+      <li>Warm-up sets, marked as warm-ups.</li>
+      <li>RPE written in a note, like RPE 8. GymBook has no RPE field, so Lightweight Baby picks it out of the note.</li>
+      <li>From the measurements file: body weight, body fat, waist, chest, upper arms and thighs.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>GymBook's CSV doesn't mark supersets or dropsets, so those come over as normal sets in order, and cool-down sets come over as normal sets too. Skipped sets are left out. Other measurements, like height or neck, are skipped. The XML file and GymBook's backup database aren't read; use the CSV.</p>
+    <p>I built the GymBook import from GymBook's documented format and a public parser of real files, without a real export of my own, so this is the import most likely to need a fix. English, Russian and German headers are handled.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://www.gymbookapp.com">GymBook website, Export section (official)</a>, <a href="https://apps.apple.com/us/app/gymbook-strength-training/id650113307">GymBook on the App Store: export your logs as XML and CSV (official)</a>, <a href="https://github.com/sallvi/localize-gymbook">GymBook's own translation files with the Settings export labels, English and Russian (official, no longer updated)</a>.</p>
+</section>
+
+<section id="lyfta">
+  <h2>Lyfta</h2>
+  <h3>Export</h3>
+  <p>In Lyfta, go to your Profile, open Settings and tap <span class="path">Export Data</span>. Lyfta makes one CSV file with your whole training log. If it asks for a format, pick CSV: Lyfta can also export FIT files, which Lightweight Baby doesn't read. You can also sign in at my.lyfta.app and export from there.</p>
+  <p>Lyfta's own pages confirm the CSV export; the exact menu path comes from another app's import guide, so the labels in your version may differ a little. The data request you send to Lyfta support by email is a different file and isn't supported.</p>
+  <p>Lyfta's file doesn't say whether the weights are in kilograms or pounds, so the preview asks you. Pick the unit you used in Lyfta.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every workout with its name, date, start time and duration.</li>
+      <li>The exercises in each workout, in order.</li>
+      <li>Supersets, grouped the way Lyfta grouped them.</li>
+      <li>Every set with weight and reps, or time for timed exercises. A weight of zero comes over as bodyweight.</li>
+      <li>Warm-up, drop and failure sets. Negative-rep and back-off sets come over as normal sets, because Lightweight Baby has no such kinds.</li>
+      <li>Kilograms or pounds, whichever you choose in the preview.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>Lyfta's CSV has no RPE or RIR, no workout or exercise notes and no body measurements, so none of these can come over.</p>
+    <p>The import follows Lyfta's CSV layout as documented from a real export. Exports from a Russian or other non-English Lyfta haven't been checked yet.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://www.lyfta.app/whats-new/whats-new-in-lyfta-import-workouts-product-update">Lyfta release notes: You can export your workouts to a CSV file (official)</a>, <a href="https://support.lyfta.app/en/article/lyfta-on-garmin">Lyfta support: export is a FIT or CSV file (official)</a>, <a href="https://griptapp.com/help/import-from-lyfta">Gript help: Import from Lyfta, with the menu path Profile, Settings, Export Data (third party)</a>.</p>
+</section>
+
+<section id="setgraph">
+  <h2>Setgraph</h2>
+  <h3>Export</h3>
+  <p>In Setgraph, open <span class="path">Settings → Account → Export</span>; the developer calls the item <span class="path">Export Set Data</span>. Your data downloads as a CSV file. Setgraph mentions set and session data, and Lightweight Baby reads the set data file.</p>
+  <p>Setgraph documents the export in its iPhone app; I couldn't confirm it in the Android version.</p>
+  <p>The file has weight columns in kilograms and pounds, so there's no unit question. If it has both, Lightweight Baby works out which one you entered and uses it as the unit.</p>
+  <div class="cols">
+  <div>
+    <h3>What comes over</h3>
+    <ul>
+      <li>Every set with its date and time, weight and reps, or time for timed exercises.</li>
+      <li>Warm-up, drop and failure labels.</li>
+      <li>RPE, if you logged it.</li>
+      <li>Set notes, collected into the exercise note.</li>
+      <li>Workouts. Setgraph's file has no workouts, only sets with a time, so Lightweight Baby sorts the sets by time and starts a new workout after a gap of more than 3 hours. Each one runs from its first to its last set.</li>
+      <li>Kilograms or pounds.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What doesn't</h3>
+    <p>Because the file has no workouts, there are no workout names: every imported workout is called Workout. Supersets aren't marked, so alternating exercises come over as separate entries in the order you did them. Distance for cardio and body measurements aren't imported.</p>
+    <p>Setgraph doesn't publish its export format, so the import follows the columns another app's working Setgraph importer reads, and I haven't had a real Setgraph file yet. Times are read as they are written in the file.</p>
+  </div>
+  </div>
+  <p class="muted">Sources: <a href="https://www.reddit.com/r/Setgraph/comments/1rcqoy3/data_export_is_now_live_csv_export_available/">Setgraph's announcement on r/Setgraph: Settings, Account, Export (official account)</a>, <a href="https://apps.apple.com/us/app/setgraph-gym-workout-tracker/id1209781676">Setgraph on the App Store: release notes and the developer's reply naming Export Set Data (official)</a>.</p>
+</section>
+
+<section class="cols">
+  <div>
+    <h2>Importing again later is safe</h2>
+    <p>If you keep using the old app for a while, export again and import the new file. Workouts that are already in Lightweight Baby are skipped, so nothing doubles up. FitNotes is the one exception to know about: its file has no times, so a day that's already imported is skipped as a whole, including sets you added to it later.</p>
+    <h2>If the file doesn't open</h2>
+    <p>The app shows the line it couldn't read instead of quietly dropping data. Send me that line at <a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a> and I'll fix the import.</p>
+  </div>
+  <div>
+    <h2>And if you ever want to leave</h2>
+    <p>Settings → Data → Export CSV writes your whole history, one row per set, with the same columns as Hevy's export. You can always take your data with you. <a href="/">More about the app</a>.</p>
+    <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Download on the <b>App Store</b></a> <a class="store" href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Get it on <b>Google Play</b></a></p>
+  </div>
+</section>
+<p class="muted">I checked the export paths on 2026-12-07 against the sources listed under each app. Menu names can change between versions; if yours differ, write to me and I'll fix the page.</p>
+</main>
+<footer>
+  <p>Move from: <a href="/move-from-hevy/">Hevy</a>, <a href="/move-from-strong/">Strong</a>, <a href="/move-from-other-apps/">FitNotes, JEFIT, Fitbod and 5 more apps</a>.</p>
+  <p>Compare: <a href="/vs/hevy/">vs Hevy</a>, <a href="/vs/strong/">vs Strong</a>, <a href="/vs/opengym/">vs openGym</a>.</p>
+  <p>Lightweight Baby is made by <a href="https://github.com/yanislav-igonin">Yan Igonin</a>, a solo developer who goes to the gym. <a href="/ru/move-from-other-apps/" hreflang="ru" lang="ru">Эта инструкция по-русски</a>.</p>
+  <nav aria-label="Help"><a href="/android/">Android APK</a><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a><a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a></nav>
+</footer>
+</div>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1826fb9b387e4b25a93e8b4f9c3fdf18"}'></script>
+</body>
+</html>

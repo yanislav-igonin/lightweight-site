@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Перенос тренировок из FitNotes, JEFIT, Fitbod, StrongLifts и еще 4 приложений</title>
+<meta name="description" content="Где лежит выгрузка в CSV в FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta и Setgraph и что из нее перейдет в Lightweight Baby, бесплатный журнал тренировок.">
+<link rel="canonical" href="https://lightweight.h0b0.dev/ru/move-from-other-apps/">
+<link rel="alternate" hreflang="en" href="https://lightweight.h0b0.dev/move-from-other-apps/">
+<link rel="alternate" hreflang="ru" href="https://lightweight.h0b0.dev/ru/move-from-other-apps/">
+<link rel="alternate" hreflang="x-default" href="https://lightweight.h0b0.dev/move-from-other-apps/">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020e44" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lightweight Baby">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Переезд на Lightweight Baby с FitNotes, JEFIT, Fitbod и еще 5 приложений">
+<meta property="og:description" content="Где лежит выгрузка в CSV в FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook, Lyfta и Setgraph и что из нее перейдет в Lightweight Baby, бесплатный журнал тренировок.">
+<meta property="og:url" content="https://lightweight.h0b0.dev/ru/move-from-other-apps/">
+<meta property="og:image" content="https://lightweight.h0b0.dev/og-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fira-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fira-condensed-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Переезд на Lightweight Baby с FitNotes, JEFIT, Fitbod и еще 5 приложений", "inLanguage": "ru", "url": "https://lightweight.h0b0.dev/ru/move-from-other-apps/", "image": "https://lightweight.h0b0.dev/og-ru.png", "dateModified": "2027-01-02", "author": {"@id": "https://lightweight.h0b0.dev/#yan"}, "about": {"@id": "https://lightweight.h0b0.dev/#app"}}, {"@type": "MobileApplication", "@id": "https://lightweight.h0b0.dev/#app", "name": "Lightweight Baby", "alternateName": ["Lightweight Baby: Gym Log", "Lightweight Baby: дневник зала"], "sameAs": ["https://apps.apple.com/app/id6841124714", "https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"], "downloadUrl": ["https://apps.apple.com/app/id6841124714", "https://play.google.com/store/apps/details?id=dev.h0b0.lightweight"], "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "url": "https://lightweight.h0b0.dev/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://lightweight.h0b0.dev/#yan"}}, {"@type": "Person", "@id": "https://lightweight.h0b0.dev/#yan", "name": "Yan Igonin", "url": "https://github.com/yanislav-igonin"}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/ru/"><img src="/img/icon-96.png" width="36" height="36" alt=""><span>Lightweight Baby</span></a>
+  <nav aria-label="Site"><a href="/ru/">Главная</a><a href="/move-from-other-apps/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Переезд на Lightweight Baby с FitNotes, JEFIT, Fitbod и еще 5 приложений</h1>
+    <p class="lead">Lightweight Baby это бесплатный журнал тренировок для iPhone и Android без рекламы, без аккаунта и без интернета. Он читает CSV-выгрузку восьми приложений с этой страницы, так что записанные подходы переезжают с тобой. Сам импорт для всех одинаковый. Отличается то, куда приложение спрятало выгрузку и что оно кладет в файл.</p>
+    <p>Твое приложение: <a href="#fitnotes">FitNotes</a>, <a href="#jefit">JEFIT</a>, <a href="#fitbod">Fitbod</a>, <a href="#stronglifts">StrongLifts 5x5</a>, <a href="#alpha-progression">Alpha Progression</a>, <a href="#gymbook">GymBook</a>, <a href="#lyfta">Lyfta</a>, <a href="#setgraph">Setgraph</a>.</p>
+    <p class="muted">Переезжаешь с Hevy или Strong? Для них есть свои инструкции: <a href="/ru/move-from-hevy/">Hevy</a>, <a href="/ru/move-from-strong/">Strong</a>.</p>
+  </div>
+  <figure class="shot">
+    <img src="/img/app-picker-ru.webp" width="540" height="1174" fetchpriority="high" alt="Список приложений на экране импорта: первым Hevy, дальше Strong, FitNotes, JEFIT, Fitbod, StrongLifts 5x5, Alpha Progression, GymBook и Lyfta, у каждого подсказка, где лежит экспорт">
+    <figcaption>На экране импорта есть все поддерживаемые приложения. Setgraph последний в списке, ниже Lyfta.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <h2>Импорт по шагам</h2>
+  <ol class="steps">
+    <li>
+      <h3>Выгрузи CSV-файл из старого приложения</h3>
+      <p>Найди свое приложение ниже, там точный путь по меню. Сохрани файл в «Файлы» на iPhone или в «Загрузки» на Android, или отправь себе, если Lightweight Baby стоит на другом телефоне. Выгрузка только делает копию, из старого приложения ничего не удаляется.</p>
+    </li>
+    <li>
+      <h3>Открой импорт</h3>
+      <p>В Lightweight Baby нажми шестеренку вверху вкладки «Тренировка», чтобы открыть настройки, долистай до раздела «Данные», нажми <span class="path">Импорт из другого приложения</span>, выбери свое приложение и файл.</p>
+    </li>
+    <li>
+      <h3>Проверь превью</h3>
+      <p>На этом шаге еще ничего не сохранено. Видно, сколько в файле тренировок и подходов, за какие даты, и каждое упражнение рядом с упражнением Lightweight Baby, в которое оно перейдет. Нажми на любую строку, чтобы выбрать другое упражнение или оставить свое. Упражнения, которые ни с чем не совпали, станут твоими собственными, так что ничего не потеряется.</p>
+    </li>
+    <li>
+      <h3>Нажми «Импорт»</h3>
+      <p>Импорт сохраняется за один раз. В конце видно, сколько тренировок перенесено и сколько пропущено, потому что они уже были. История, графики и рекорды обновляются сразу.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Что лежит в выгрузке</h2>
+  <p>Чего нет в файле, того не перенесет ни одно приложение. Даты, упражнения, вес и повторения есть у всех восьми.</p>
+  <table class="cmp five" role="table">
+    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Приложение</th><th scope="col" role="columnheader">Названия тренировок</th><th scope="col" role="columnheader">Типы подходов</th><th scope="col" role="columnheader">Суперсеты</th><th scope="col" role="columnheader">Замеры тела</th></tr></thead>
+    <tbody role="rowgroup">
+    <tr role="row"><th scope="row" role="rowheader"><a href="#fitnotes">FitNotes</a></th><td data-h="Названия тренировок" role="cell">Нет</td><td data-h="Типы подходов" role="cell">Нет</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Да, второй файл</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#jefit">JEFIT</a></th><td data-h="Названия тренировок" role="cell">Нет</td><td data-h="Типы подходов" role="cell">Нет</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Не переносятся</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#fitbod">Fitbod</a></th><td data-h="Названия тренировок" role="cell">Нет</td><td data-h="Типы подходов" role="cell">Разминка</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Нет</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#stronglifts">StrongLifts 5x5</a></th><td data-h="Названия тренировок" role="cell">Да</td><td data-h="Типы подходов" role="cell">Нет, только рабочие</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Не переносятся</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#alpha-progression">Alpha Progression</a></th><td data-h="Названия тренировок" role="cell">Да</td><td data-h="Типы подходов" role="cell">Разминка, дропсет</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Не переносятся</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#gymbook">GymBook</a></th><td data-h="Названия тренировок" role="cell">Да</td><td data-h="Типы подходов" role="cell">Разминка</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Да, второй файл</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#lyfta">Lyfta</a></th><td data-h="Названия тренировок" role="cell">Да</td><td data-h="Типы подходов" role="cell">Разминка, дропсет, отказ</td><td data-h="Суперсеты" role="cell">Да</td><td data-h="Замеры тела" role="cell">Нет</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="#setgraph">Setgraph</a></th><td data-h="Названия тренировок" role="cell">Нет</td><td data-h="Типы подходов" role="cell">Разминка, дропсет, отказ</td><td data-h="Суперсеты" role="cell">Нет</td><td data-h="Замеры тела" role="cell">Нет</td></tr>
+    </tbody>
+  </table>
+  <p>Программы не переносятся ни из одного из этих приложений: их один раз собираешь на вкладке «Программы». Дистанция для кардио тоже не переносится.</p>
+</section>
+
+<section id="fitnotes">
+  <h2>FitNotes</h2>
+  <h3>Выгрузка</h3>
+  <p>На Android нажми меню <span class="path">⋮</span> на главном экране FitNotes, открой <span class="path">Settings</span> и в разделе Data нажми <span class="path">Spreadsheet Export</span>. Выбери <span class="path">Workout</span>, потом <span class="path">Save Export</span>, чтобы сохранить CSV-файл на телефон, или <span class="path">Share Export</span>, чтобы отправить его себе или в Google Drive. Если ты записываешь вес тела в FitNotes, повтори то же самое с <span class="path">Body Tracker</span>: это второй CSV-файл.</p>
+  <p>FitNotes для iPhone это отдельное приложение другого разработчика. Там путь <span class="path">Settings → Backup &amp; Export → Export CSV</span>, для тренировок или для body tracker, файл сохраняется в iCloud Drive или уходит по почте. Lightweight Baby читает CSV из обоих приложений.</p>
+  <p>Нужен именно CSV, а не Backup. Файл бэкапа .fitnotes это собственная база FitNotes, Lightweight Baby его не читает.</p>
+  <p>FitNotes пишет kgs или lbs в каждой строке, поэтому вопроса про единицы не будет, и файл, где есть и то и другое, тоже читается.</p>
+  <p>Если ты выгрузил и Body Tracker, запусти импорт еще раз с этим файлом. Замеры появятся на вкладке «Прогресс».</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждый день тренировок как одна тренировка с датой. FitNotes не хранит названия тренировок и время начала, поэтому каждый день переедет с названием «Тренировка» и датой, без длительности.</li>
+      <li>Упражнения каждого дня в том порядке, в котором ты их записывал. Комментарии к подходам собираются в заметку упражнения.</li>
+      <li>Каждый подход с весом и повторениями или со временем для упражнений на время, вроде планки.</li>
+      <li>Подходы с собственным весом, где в FitNotes нет веса, так и переедут.</li>
+      <li>Килограммы или фунты, как написано в каждой строке, так что разные единицы для разных упражнений тоже работают.</li>
+      <li>Из файла Body Tracker: вес тела, процент жира, талия, грудь, бицепс и бедро, с датой и временем.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>В CSV из FitNotes нет пометок разминки, дропсетов и отказа, нет RPE и суперсетов, поэтому все подходы переедут как обычные рабочие. Дистанция для кардио не переносится, время переносится. Записи Body Tracker кроме шести выше, например шея или рост, пропускаются, а обхваты вроде талии переедут тем числом, что в файле, без пересчета дюймов в сантиметры.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="http://www.fitnotesapp.com/settings/">FitNotes for Android: Settings help</a>, <a href="https://www.getfitnotes.com/docs/backup-export.html">FitNotes for iPhone: Backup &amp; Export</a>.</p>
+</section>
+
+<section id="jefit">
+  <h2>JEFIT</h2>
+  <h3>Выгрузка</h3>
+  <p>Экспорт в JEFIT есть на сайте, а не в приложении. Войди на jefit.com в браузере, открой <span class="path">Settings</span>, перейди в <span class="path">Data Controls</span> и выбери <span class="path">Export Data</span>. Получится один CSV-файл со всей историей аккаунта. Если скачивал на компьютере, отправь файл на телефон, например почтой или через облако.</p>
+  <p>Не открывай и не пересохраняй файл в Excel или Google Таблицах. Он разбит на секции, и табличные программы обычно ломают эту разметку. Загружай файл ровно таким, каким скачал.</p>
+  <p>В файле написано, в килограммах или в фунтах ведется твой аккаунт JEFIT, поэтому вопроса про единицы не будет.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая тренировка со временем начала и конца. Названия тренировок JEFIT не выгружает, поэтому каждая переедет с названием «Тренировка» и датой.</li>
+      <li>Упражнения каждой тренировки в том порядке, в котором ты их записывал, включая твои собственные упражнения.</li>
+      <li>Каждый подход с весом и повторениями, а статика вроде планки или стульчика у стены в секундах.</li>
+      <li>Подходы с собственным весом, записанные в JEFIT без веса, так и переедут.</li>
+      <li>Заметки к упражнениям.</li>
+      <li>Килограммы или фунты, по настройке твоего аккаунта JEFIT.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>В JEFIT можно отмечать разминочные подходы, отказ и дропсеты и собирать суперсеты, но в журнале тренировок в выгрузке этого нет, поэтому все подходы переедут как обычные рабочие. Кардио пропускается. Замеры тела из профиля JEFIT, планы и программы, время отдыха не переносятся. Упражнения, которые ты открыл в тренировке, но не записал ни одного подхода, тоже пропускаются.</p>
+    <p>JEFIT хранит время тренировок в UTC и одно смещение часового пояса на весь аккаунт. Lightweight Baby применяет это смещение ко всей истории, поэтому тренировки, записанные в поездке или по другую сторону перехода на летнее время, могут съехать на час. Даты и подходы от этого не меняются.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://www.jefit.com/support/faq">JEFIT FAQ: Can I export my JEFIT data?</a>.</p>
+</section>
+
+<section id="fitbod">
+  <h2>Fitbod</h2>
+  <h3>Выгрузка</h3>
+  <p>В Fitbod на iPhone открой вкладку <span class="path">Log</span>, нажми шестеренку в правом верхнем углу, пролистай вниз и нажми <span class="path">Export Workout Data</span>. Fitbod сделает CSV-файл, обычно он называется WorkoutExport.csv, и откроет меню «Поделиться». Сохрани его в «Файлы» или отправь себе, если Lightweight Baby стоит на другом телефоне.</p>
+  <p>В справке самого Fitbod этот экспорт не описан, поэтому шаги взяты из инструкций по импорту в других приложениях. Если в твоей версии меню выглядит иначе, ищи экспорт в настройках на вкладке Log. На Android я не нашел в Fitbod кнопки экспорта. Поддержка Fitbod может прислать файл с данными, но он устроен по-другому, и Lightweight Baby пока его не читает.</p>
+  <p>В заголовке файла написано, килограммы там или фунты, поэтому вопроса про единицы не будет.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая тренировка с датой и временем начала. Fitbod пишет время в UTC, а Lightweight Baby показывает его в часовом поясе телефона.</li>
+      <li>Упражнения каждой тренировки по порядку, с заметками.</li>
+      <li>Каждый подход с весом и повторениями или с секундами для подходов на время.</li>
+      <li>Разминочные подходы, они так и помечаются.</li>
+      <li>Вес гантелей на одну гантель, ровно как ты записывал. Множитель Fitbod для пары, который он использует для объема, не учитывается.</li>
+      <li>Килограммы или фунты, в зависимости от выгрузки.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>В выгрузке Fitbod нет названий тренировок и времени окончания, поэтому тренировки переедут с названием «Тренировка» и датой, без длительности. В ней нет дропсетов, отказа, RPE и суперсетов, такие подходы переедут как обычные рабочие. Дистанция, наклон и сопротивление для кардио не переносятся. Сохраненных тренировок и планов Fitbod в выгрузке нет. Замеров тела в выгрузке Fitbod тоже нет.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://griptapp.com/help/import-from-fitbod">Gript: How to import workouts from Fitbod (third party; Fitbod's help center doesn't document the export)</a>.</p>
+</section>
+
+<section id="stronglifts">
+  <h2>StrongLifts 5x5</h2>
+  <h3>Выгрузка</h3>
+  <p>Открой StrongLifts и зайди в <span class="path">Settings → Export Data</span>. Данные откроются CSV-документом. Нажми кнопку «Поделиться», чтобы отправить копию себе на почту, или сохрани файл в «Файлы» на iPhone или в «Загрузки» на Android.</p>
+  <p>Если StrongLifts не пускает дальше пейволла, в его справке есть другой способ: нажми иконку меню в правом верхнем углу, потом <span class="path">Contact Support</span> и отправь готовое письмо на свой адрес. CSV придет вложением в этом письме.</p>
+  <p>В заголовке файла написано KG или LB, поэтому вопроса про единицы не будет.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая тренировка с названием, например Workout A или Workout B, датой, временем начала и конца.</li>
+      <li>Упражнения в каждой тренировке по порядку, с заметками.</li>
+      <li>Каждый рабочий подход с весом и повторениями, из колонок Set 1, Set 2 и дальше.</li>
+      <li>Подходы с собственным весом без отягощения и подходы на время, если они есть в файле.</li>
+      <li>Килограммы или фунты, в зависимости от выгрузки.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>Пропущенный подход, сохраненный с 0 повторений, не переносится. Разминочных подходов в выгрузке StrongLifts нет, как и RPE, дропсетов и суперсетов. Колонка веса тела, название программы и итоговые колонки вроде e1RM и объема не переносятся: Lightweight Baby сам считает рекорды и объем по твоим подходам. Свои Workout A и Workout B ты один раз собираешь на вкладке «Программы» в Lightweight Baby, а вес тела можно записывать на вкладке «Прогресс».</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://support.stronglifts.com/article/131-export">StrongLifts help: How do I export my StrongLifts workouts?</a>.</p>
+</section>
+
+<section id="alpha-progression">
+  <h2>Alpha Progression</h2>
+  <h3>Выгрузка</h3>
+  <p>В Alpha Progression открой настройки и найди выгрузку данных (в других инструкциях пункт называют <span class="path">Export training data</span>). Alpha Progression делает отдельный CSV-файл для каждого вида данных: программы, история тренировок, свои упражнения и замеры тела. Lightweight Baby нужен файл с <span class="path">историей тренировок</span>. В новых версиях его можно отправить по почте, скачать .csv или скопировать в буфер обмена; выбирай почту или скачивание, потому что нужен именно файл.</p>
+  <p>В официальном гайде Alpha Progression выгрузка в CSV описана, но пункты меню не названы, так что в твоей версии подписи могут немного отличаться.</p>
+  <p>Alpha Progression называет упражнения вместе с оборудованием, например Bench Press · Barbell, так они и будут в списке. Интерфейса на русском у Alpha Progression нет, поэтому названия в файле английские. Для каждого упражнения в файле написано, килограммы это или фунты, так что вопроса про единицы здесь не будет.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая записанная тренировка с названием, датой, временем начала и длительностью. Подписи программы, дня и недели после названия не переносятся.</li>
+      <li>Упражнения в каждой тренировке по порядку, с заметками.</li>
+      <li>Каждый подход с весом и повторениями, только с повторениями для упражнений со своим весом или со временем для упражнений на время, вроде планки. Свой вес плюс отягощение, например +10, переносится как дополнительный вес.</li>
+      <li>Разминочные подходы, если калькулятор разминки Alpha Progression записал их в выгрузку.</li>
+      <li>Дропсеты. В файле написано только, сколько дропсетов было в упражнении, поэтому последние столько подходов становятся сбросами веса после предыдущего подхода.</li>
+      <li>RIR, если ты его записывал, сохраняется как RPE: RIR 2 станет RPE 8.</li>
+      <li>Килограммы и фунты, даже вперемешку в одной тренировке. Фунты пересчитываются, а единицу в Lightweight Baby можно потом переключить.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>Суперсетов я не видел ни в одной выгрузке Alpha Progression, поэтому такие тренировки переедут просто как упражнения по порядку. Подходы, которые были в плане, но не записаны, пропускаются. Кардио переносится только со временем, без дистанции. Программы, данные своих упражнений и замеры тела в Alpha Progression лежат в отдельных файлах и в этот импорт не входят.</p>
+    <p>Импорт сделан по настоящим выгрузкам из английского интерфейса Alpha Progression. Если приложение у тебя на другом языке, например на немецком, часть подписей в файле может быть переведена, и импорт может не сработать.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://alphaprogression.com/en/blog/alpha-progression-guide">Alpha Progression: The Complete Alpha Progression Guide, section Exporting your data (official)</a>, <a href="https://apps.apple.com/us/app/alpha-progression-gym-tracker/id1462277793">Alpha Progression on the App Store: description and release notes on export options (official)</a>, <a href="https://symmetricstrength.com/import">Symmetric Strength import guide, which names the menu item Export training data (third party)</a>.</p>
+</section>
+
+<section id="gymbook">
+  <h2>GymBook</h2>
+  <h3>Выгрузка</h3>
+  <p>В GymBook открой настройки, раздел <span class="path">Экспорт</span> (в английском интерфейсе Export, в старых версиях Export via email), и нажми <span class="path">Журнал</span>, пункт про экспорт записей в CSV или XML. GymBook делает оба файла, Lightweight Baby нужен CSV, с названием вроде GymBook-Logs-2026-12-07.csv. Замеры тела выгружаются отдельно, и этот файл тоже можно загрузить. Сохрани файлы в «Файлы» или отправь себе по почте, если они нужны на другом телефоне.</p>
+  <p>В текстах самого GymBook экспорт указан как функция GymBook Pro, так что в бесплатной версии он может быть закрыт.</p>
+  <p>GymBook пишет единицу в каждом весе, например 60 кг или 135 lb, поэтому вопроса про единицы не будет, а фунты пересчитываются.</p>
+  <p>Для замеров запусти импорт еще раз, снова выбери GymBook и файл с замерами.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая тренировка по дате и названию. Она идет от первого до последнего записанного подхода.</li>
+      <li>Упражнения в каждой тренировке по порядку. Заметки к подходам собираются в заметку упражнения.</li>
+      <li>Каждый подход с весом и повторениями или со временем для упражнений на время, вроде планки. Килограммы и фунты, даже вперемешку.</li>
+      <li>Разминочные подходы, они так и помечаются.</li>
+      <li>RPE, записанный в заметке, например RPE 8. Отдельного поля для RPE в GymBook нет, поэтому Lightweight Baby берет его из заметки.</li>
+      <li>Из файла с замерами: вес тела, процент жира, талия, грудь, бицепс и бедра.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>В CSV из GymBook суперсеты и дропсеты никак не отмечены, поэтому они переедут обычными подходами по порядку, заминочные подходы тоже станут обычными. Пропущенные подходы не переносятся. Другие замеры, например рост или шея, пропускаются. XML-файл и резервная копия GymBook не читаются, нужен CSV.</p>
+    <p>Импорт из GymBook я сделал по описанию формата GymBook и открытому парсеру настоящих файлов, без своей настоящей выгрузки, так что этот импорт скорее других может потребовать починки. Заголовки на английском, русском и немецком он понимает.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://www.gymbookapp.com">GymBook website, Export section (official)</a>, <a href="https://apps.apple.com/us/app/gymbook-strength-training/id650113307">GymBook on the App Store: export your logs as XML and CSV (official)</a>, <a href="https://github.com/sallvi/localize-gymbook">GymBook's own translation files with the Settings export labels, English and Russian (official, no longer updated)</a>.</p>
+</section>
+
+<section id="lyfta">
+  <h2>Lyfta</h2>
+  <h3>Выгрузка</h3>
+  <p>В Lyfta зайди в профиль, открой настройки и нажми <span class="path">Export Data</span>. Lyfta сделает один CSV-файл со всем журналом тренировок. Если спросит формат, выбирай CSV: Lyfta умеет выгружать еще и FIT, а его Lightweight Baby не читает. Еще можно войти на my.lyfta.app и выгрузить файл там.</p>
+  <p>Выгрузку в CSV подтверждают страницы самой Lyfta, а точный путь по меню взят из инструкции другого приложения, так что в твоей версии подписи могут немного отличаться. Запрос данных через поддержку Lyfta по почте дает другой файл, он не поддерживается.</p>
+  <p>В файле Lyfta не написано, в килограммах веса или в фунтах, поэтому превью спросит. Выбери ту единицу, в которой записывал в Lyfta.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждая тренировка с названием, датой, временем начала и длительностью.</li>
+      <li>Упражнения в каждой тренировке по порядку.</li>
+      <li>Суперсеты, сгруппированные так же, как в Lyfta.</li>
+      <li>Каждый подход с весом и повторениями или со временем для упражнений на время. Нулевой вес переносится как свой вес.</li>
+      <li>Разминочные подходы, дропсеты и подходы до отказа. Негативные подходы и back-off переедут обычными, таких типов в Lightweight Baby нет.</li>
+      <li>Килограммы или фунты, то, что ты выберешь в превью.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>В CSV из Lyfta нет RPE и RIR, нет заметок к тренировкам и упражнениям и нет замеров тела, поэтому они не переносятся.</p>
+    <p>Импорт сделан по формату CSV из Lyfta, описанному по настоящей выгрузке. Выгрузки из Lyfta на русском и других языках пока не проверены.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://www.lyfta.app/whats-new/whats-new-in-lyfta-import-workouts-product-update">Lyfta release notes: You can export your workouts to a CSV file (official)</a>, <a href="https://support.lyfta.app/en/article/lyfta-on-garmin">Lyfta support: export is a FIT or CSV file (official)</a>, <a href="https://griptapp.com/help/import-from-lyfta">Gript help: Import from Lyfta, with the menu path Profile, Settings, Export Data (third party)</a>.</p>
+</section>
+
+<section id="setgraph">
+  <h2>Setgraph</h2>
+  <h3>Выгрузка</h3>
+  <p>В Setgraph открой <span class="path">Settings → Account → Export</span>, разработчик называет этот пункт <span class="path">Export Set Data</span>. Данные скачаются CSV-файлом. Setgraph пишет про данные подходов и сессий, Lightweight Baby читает файл с подходами.</p>
+  <p>Русского интерфейса у Setgraph нет, поэтому пункты меню на английском. Выгрузка описана для iPhone, в версии для Android я ее подтвердить не смог.</p>
+  <p>В файле есть колонки веса в килограммах и в фунтах, поэтому вопроса про единицы не будет. Если есть обе, Lightweight Baby сам поймет, в какой единице ты записывал.</p>
+  <div class="cols">
+  <div>
+    <h3>Что переносится</h3>
+    <ul>
+      <li>Каждый подход с датой и временем, весом и повторениями или со временем для упражнений на время.</li>
+      <li>Метки разминки, дропсета и отказа.</li>
+      <li>RPE, если ты его записывал.</li>
+      <li>Заметки к подходам, они собираются в заметку упражнения.</li>
+      <li>Тренировки. В файле Setgraph нет тренировок, только подходы со временем, поэтому Lightweight Baby сортирует подходы по времени и начинает новую тренировку после перерыва больше 3 часов. Каждая идет от первого до последнего подхода.</li>
+      <li>Килограммы или фунты.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Что не переносится</h3>
+    <p>Раз в файле нет тренировок, нет и их названий: каждая перенесенная тренировка называется Workout. Суперсеты не отмечены, поэтому упражнения, которые ты чередовал, переедут отдельными записями в том порядке, в каком ты их делал. Дистанция для кардио и замеры тела не переносятся.</p>
+    <p>Setgraph не публикует формат выгрузки, поэтому импорт читает те колонки, которые читает рабочий импорт Setgraph в другом приложении, а настоящего файла из Setgraph у меня пока не было. Время читается так, как оно записано в файле.</p>
+  </div>
+  </div>
+  <p class="muted">Источники: <a href="https://www.reddit.com/r/Setgraph/comments/1rcqoy3/data_export_is_now_live_csv_export_available/">Setgraph's announcement on r/Setgraph: Settings, Account, Export (official account)</a>, <a href="https://apps.apple.com/us/app/setgraph-gym-workout-tracker/id1209781676">Setgraph on the App Store: release notes and the developer's reply naming Export Set Data (official)</a>.</p>
+</section>
+
+<section class="cols">
+  <div>
+    <h2>Повторный импорт безопасен</h2>
+    <p>Если ты еще какое-то время пользуешься старым приложением, выгрузи файл снова и загрузи новый. Тренировки, которые уже есть в Lightweight Baby, пропускаются, так что ничего не задвоится. Исключение одно, FitNotes: времени в его файле нет, поэтому уже перенесенный день пропускается целиком, вместе с подходами, которые ты добавил в него позже.</p>
+    <h2>Если файл не открывается</h2>
+    <p>Приложение покажет строку, на которой споткнулось, а не выкинет данные молча. Пришли мне эту строку на <a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a>, и я починю импорт.</p>
+  </div>
+  <div>
+    <h2>А если захочешь уйти</h2>
+    <p>Настройки → Данные → Экспорт CSV сохраняет всю историю, по строке на подход, с теми же колонками, что у Hevy. Данные всегда можно забрать с собой. <a href="/ru/">Подробнее о приложении</a>.</p>
+    <p class="stores"><a class="store" href="https://apps.apple.com/app/id6841124714">Скачать в <b>App Store</b></a> <a class="store" href="https://play.google.com/store/apps/details?id=dev.h0b0.lightweight">Доступно в <b>Google Play</b></a></p>
+  </div>
+</section>
+<p class="muted">Пути к выгрузке я проверил 2026-12-07 по источникам, указанным у каждого приложения. Названия пунктов меню могут меняться от версии к версии; если у тебя они другие, напиши мне, и я поправлю страницу.</p>
+</main>
+<footer>
+  <p>Переезд с: <a href="/ru/move-from-hevy/">Hevy</a>, <a href="/ru/move-from-strong/">Strong</a>, <a href="/ru/move-from-other-apps/">FitNotes, JEFIT, Fitbod и еще 5 приложений</a>.</p>
+  <p>Сравнения: <a href="/ru/vs/hevy/">с Hevy</a>, <a href="/ru/vs/strong/">со Strong</a>, <a href="/ru/vs/opengym/">с openGym</a>.</p>
+  <p>Lightweight Baby делает <a href="https://github.com/yanislav-igonin">Ян Игонин</a>, разработчик-одиночка, который сам ходит в зал. <a href="/move-from-other-apps/" hreflang="en" lang="en">This guide in English</a>.</p>
+  <nav aria-label="Помощь"><a href="/ru/android/">APK для Android</a><a href="/ru/support/">Поддержка</a><a href="/ru/privacy/">Политика конфиденциальности</a><a href="mailto:lightweight@h0b0.dev">lightweight@h0b0.dev</a></nav>
+</footer>
+</div>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1826fb9b387e4b25a93e8b4f9c3fdf18"}'></script>
+</body>
+</html>
